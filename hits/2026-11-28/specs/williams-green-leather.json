@@ -1,0 +1,28 @@
+{
+ "photo": "hits/2026-11-28/williams-green-leather.jpg",
+ "card_rect": [
+  190,
+  440,
+  1240,
+  1752
+ ],
+ "name": "JAMESON WILLIAMS",
+ "detail": "GREEN LEATHER #'D 85/99",
+ "product": "2026 TOPPS CHROME FOOTBALL",
+ "opener": [
+  "SATURDAY'S",
+  "LIVE SHOW",
+  "HITS"
+ ],
+ "pulled": [
+  "PULLED LIVE",
+  "IN THE LIONS SPOT"
+ ],
+ "outro": [
+  "PULLED LIVE ON WHATNOT",
+  "@outta_nowhere_cards",
+  "ALL HITS: ON-CARDS.COM"
+ ],
+ "audio_file": "music/stomp-clap-rock.mp3",
+ "seed": 9
+}

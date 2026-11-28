@@ -1,0 +1,28 @@
+{
+ "photo": "hits/2026-11-28/bigsby-lightboard.jpg",
+ "card_rect": [
+  90,
+  90,
+  1440,
+  1777
+ ],
+ "name": "TANK BIGSBY",
+ "detail": "LIGHTBOARD LOGO SP",
+ "product": "2026 TOPPS CHROME FOOTBALL",
+ "opener": [
+  "SATURDAY'S",
+  "LIVE SHOW",
+  "HITS"
+ ],
+ "pulled": [
+  "PULLED LIVE",
+  "IN THE EAGLES SPOT"
+ ],
+ "outro": [
+  "PULLED LIVE ON WHATNOT",
+  "@outta_nowhere_cards",
+  "ALL HITS: ON-CARDS.COM"
+ ],
+ "audio_file": "music/trap-action.mp3",
+ "seed": 7
+}

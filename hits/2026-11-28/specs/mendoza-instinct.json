@@ -1,0 +1,28 @@
+{
+ "photo": "hits/2026-11-28/mendoza-instinct.jpg",
+ "card_rect": [
+  180,
+  380,
+  1210,
+  1667
+ ],
+ "name": "FERNANDO MENDOZA",
+ "detail": "INSTINCT INSERT RC",
+ "product": "2026 TOPPS CHROME FOOTBALL",
+ "opener": [
+  "SATURDAY'S",
+  "LIVE SHOW",
+  "HITS"
+ ],
+ "pulled": [
+  "PULLED LIVE",
+  "IN THE RAIDERS SPOT"
+ ],
+ "outro": [
+  "PULLED LIVE ON WHATNOT",
+  "@outta_nowhere_cards",
+  "ALL HITS: ON-CARDS.COM"
+ ],
+ "audio_file": "music/blues-rock-12.mp3",
+ "seed": 8
+}
