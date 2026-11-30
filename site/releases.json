@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-22",
+ "checked": "2026-11-30",
  "sources": [
   {
    "name": "Topps.com release calendar",
@@ -12,59 +12,11 @@
  ],
  "items": [
   {
-   "date": "2026-11-24",
-   "name": "2025-26 Topps Five Star Basketball",
-   "sport": "Basketball",
-   "brand": "Topps",
-   "source": "Topps.com release calendar",
-   "faq": true
-  },
-  {
-   "date": "2026-11-25",
-   "name": "2025-26 Panini National Treasures Road to World Cup Soccer",
-   "sport": "Soccer",
-   "brand": "Panini",
-   "source": "Cardsmiths Breaks release calendar",
-   "faq": false
-  },
-  {
-   "date": "2026-11-25",
-   "name": "2025-26 Topps Stadium Club Basketball",
-   "sport": "Basketball",
-   "brand": "Topps",
-   "source": "Topps.com release calendar",
-   "faq": true
-  },
-  {
-   "date": "2026-11-25",
-   "name": "2026 Topps Gilded Collection Baseball",
-   "sport": "Baseball",
-   "brand": "Topps",
-   "source": "Topps.com release calendar",
-   "faq": false
-  },
-  {
-   "date": "2026-11-25",
-   "name": "2026-27 Upper Deck Black Diamond Hockey",
-   "sport": "Hockey",
-   "brand": "Upper Deck",
-   "source": "Cardsmiths Breaks release calendar",
-   "faq": false
-  },
-  {
    "date": "2026-12-02",
    "name": "2026 Panini Crown Royale WNBA",
    "sport": "Basketball",
    "brand": "Panini",
    "source": "Cardsmiths Breaks release calendar",
-   "faq": false
-  },
-  {
-   "date": "2026-12-03",
-   "name": "Topps Merlin UEFA Club Competitions 2025/26",
-   "sport": "Soccer",
-   "brand": "Topps",
-   "source": "Topps.com release calendar",
    "faq": false
   },
   {
@@ -84,14 +36,6 @@
    "faq": true
   },
   {
-   "date": "2026-12-04",
-   "name": "2026 Panini Donruss Elite Road to Women's World Cup",
-   "sport": "Soccer",
-   "brand": "Panini",
-   "source": "Cardsmiths Breaks release calendar",
-   "faq": false
-  },
-  {
    "date": "2026-12-09",
    "name": "2026 Topps Chrome Update Series Baseball",
    "sport": "Baseball",
@@ -109,20 +53,28 @@
    "faq": false
   },
   {
+   "date": "2026-12-09",
+   "name": "2025-26 Upper Deck The Cup Hockey",
+   "sport": "Hockey",
+   "brand": "Upper Deck",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Topps Merlin UEFA Club Competitions 2025/26",
+   "sport": "Soccer",
+   "brand": "Topps",
+   "source": "Topps.com release calendar",
+   "faq": false
+  },
+  {
    "date": "2026-12-10",
    "name": "2026-27 Topps Hoops Basketball",
    "sport": "Basketball",
    "brand": "Topps",
-   "source": "Cardsmiths Breaks release calendar",
+   "source": "Topps.com release calendar",
    "faq": true
-  },
-  {
-   "date": "2026-12-11",
-   "name": "2026 Panini Three and Two Baseball",
-   "sport": "Baseball",
-   "brand": "Panini",
-   "source": "Cardsmiths Breaks release calendar",
-   "faq": false
   },
   {
    "date": "2026-12-16",
@@ -177,11 +129,19 @@
    "faq": false
   },
   {
+   "date": "2026-12-16",
+   "name": "2026-27 Upper Deck Allure Hockey",
+   "sport": "Hockey",
+   "brand": "Upper Deck",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
    "date": "2026-12-17",
    "name": "2026 Topps Stadium Club Football",
    "sport": "Football",
    "brand": "Topps",
-   "source": "Cardsmiths Breaks release calendar",
+   "source": "Topps.com release calendar",
    "faq": true
   },
   {
@@ -217,11 +177,43 @@
    "faq": false
   },
   {
+   "date": "2026-12-23",
+   "name": "2026 Topps Chrome Marvel Studios",
+   "sport": "Non-sport",
+   "brand": "Topps",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
    "date": "2026-12-30",
    "name": "2026 Topps Triumphant Tennis",
    "sport": "Tennis",
    "brand": "Topps",
    "source": "Topps.com release calendar",
+   "faq": false
+  },
+  {
+   "date": "2026-12-30",
+   "name": "2026 Panini Three and Two Baseball",
+   "sport": "Baseball",
+   "brand": "Panini",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
+   "date": "2026-12-30",
+   "name": "2026 Panini Prizm Football",
+   "sport": "Football",
+   "brand": "Panini",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": true
+  },
+  {
+   "date": "2027-01-08",
+   "name": "2026 Panini Donruss Elite Road to Women's World Cup",
+   "sport": "Soccer",
+   "brand": "Panini",
+   "source": "Cardsmiths Breaks release calendar",
    "faq": false
   },
   {
