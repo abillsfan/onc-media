@@ -28,7 +28,10 @@ more than 20 hours before the next evening's, so they never trip the duplicate g
     (`source` = public raw.githubusercontent.com URL of the mp4)
 - Whatnot shows tab: https://www.whatnot.com/user/outta_nowhere_cards/shows (read through the built-in browser on Carl's PC; whatnot.com is already approved there)
 - Public video base URL: `https://raw.githubusercontent.com/abillsfan/onc-media/main/reels/`
-- Website https://on-cards.com · Whatnot https://www.whatnot.com/user/outta_nowhere_cards · eBay https://www.ebay.com/usr/cwright181
+- Website https://on-cards.com · Whatnot https://www.whatnot.com/invite/outta_nowhere_cards · eBay https://www.ebay.com/usr/cwright181
+- **Whatnot link in captions (Carl, Dec 4 2026):** every caption, post and button that sends people to Whatnot uses the invite link
+  https://www.whatnot.com/invite/outta_nowhere_cards (Carl gets credit for sign-ups through it). Never use the old
+  /user/outta_nowhere_cards profile link in new captions. The profile URL is only for reading the shows tab, stats and reviews.
 
 ## Steps
 1. **Duplicate guard.** Read `reels/log.json`. If a brand or show reel (any log entry) was posted in the last 20 hours, stop and

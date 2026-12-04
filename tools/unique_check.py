@@ -20,7 +20,11 @@ def sha(p):
         for b in iter(lambda: f.read(1 << 20), b""): h.update(b)
     return h.hexdigest()
 
-def norm(s): return " ".join((s or "").split()).lower()
+def norm(s):
+    # The Whatnot profile link and the invite link (Carl, Dec 4 2026) count as the same link,
+    # so swapping one for the other never makes an old caption "new".
+    s = (s or "").replace("whatnot.com/invite/outta_nowhere_cards", "whatnot.com/user/outta_nowhere_cards")
+    return " ".join(s.split()).lower()
 
 def canon(spec): return json.dumps(spec, sort_keys=True)
 
