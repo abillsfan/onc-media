@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-06",
  "sources": [
   {
    "name": "Topps.com release calendar",
@@ -12,28 +12,12 @@
  ],
  "items": [
   {
-   "date": "2026-12-02",
-   "name": "2026 Panini Crown Royale WNBA",
-   "sport": "Basketball",
-   "brand": "Panini",
-   "source": "Cardsmiths Breaks release calendar",
-   "faq": false
-  },
-  {
-   "date": "2026-12-04",
-   "name": "2026 Topps Royalty WWE",
-   "sport": "Wrestling",
+   "date": "2026-12-07",
+   "name": "Topps Official Club Collector Tins",
+   "sport": "Soccer",
    "brand": "Topps",
    "source": "Topps.com release calendar",
    "faq": false
-  },
-  {
-   "date": "2026-12-04",
-   "name": "2026 Bowman U Signature Football",
-   "sport": "Football",
-   "brand": "Bowman",
-   "source": "Topps.com release calendar",
-   "faq": true
   },
   {
    "date": "2026-12-09",
@@ -61,6 +45,14 @@
    "faq": false
   },
   {
+   "date": "2026-12-09",
+   "name": "2026 Fleer Transformers The Movie 40th Anniversary",
+   "sport": "Non-sport",
+   "brand": "Fleer",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
    "date": "2026-12-10",
    "name": "Topps Merlin UEFA Club Competitions 2025/26",
    "sport": "Soccer",
@@ -74,7 +66,24 @@
    "sport": "Basketball",
    "brand": "Topps",
    "source": "Topps.com release calendar",
-   "faq": true
+   "faq": true,
+   "note": "Topps.com lists Mega Boxes Dec 17"
+  },
+  {
+   "date": "2026-12-10",
+   "name": "2026 Topps Carbon Formula 1",
+   "sport": "Racing",
+   "brand": "Topps",
+   "source": "Topps.com release calendar",
+   "faq": false
+  },
+  {
+   "date": "2026-12-15",
+   "name": "2026 Panini Prizm Disney Friends and Foes",
+   "sport": "Non-sport",
+   "brand": "Panini",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
   },
   {
    "date": "2026-12-16",
@@ -142,15 +151,8 @@
    "sport": "Football",
    "brand": "Topps",
    "source": "Topps.com release calendar",
-   "faq": true
-  },
-  {
-   "date": "2026-12-17",
-   "name": "2026 Topps Composite Formula 1",
-   "sport": "Racing",
-   "brand": "Topps",
-   "source": "Topps.com release calendar",
-   "faq": false
+   "faq": true,
+   "note": "Cardsmiths Breaks lists Dec 23"
   },
   {
    "date": "2026-12-18",
@@ -159,6 +161,14 @@
    "brand": "Panini",
    "source": "Cardsmiths Breaks release calendar",
    "faq": true
+  },
+  {
+   "date": "2026-12-21",
+   "name": "2026 Panini Prizm Marvel Villains",
+   "sport": "Non-sport",
+   "brand": "Panini",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
   },
   {
    "date": "2026-12-23",
@@ -181,7 +191,23 @@
    "name": "2026 Topps Chrome Marvel Studios",
    "sport": "Non-sport",
    "brand": "Topps",
+   "source": "Topps.com release calendar",
+   "faq": false
+  },
+  {
+   "date": "2026-12-28",
+   "name": "2026 Topps MLS Black and White Soccer",
+   "sport": "Soccer",
+   "brand": "Topps",
    "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
+   "date": "2026-12-29",
+   "name": "2026 Topps Composite Formula 1",
+   "sport": "Racing",
+   "brand": "Topps",
+   "source": "Topps.com release calendar",
    "faq": false
   },
   {
@@ -209,6 +235,30 @@
    "faq": true
   },
   {
+   "date": "2026-12-30",
+   "name": "2026 Topps Star Wars Masterwork",
+   "sport": "Non-sport",
+   "brand": "Topps",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
+   "date": "2026-12-30",
+   "name": "2026 Upper Deck Metal Universe Space Jam 30th Anniversary",
+   "sport": "Non-sport",
+   "brand": "Upper Deck",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
+   "date": "2026-12-31",
+   "name": "2025-26 Topps True Football Bundesliga",
+   "sport": "Soccer",
+   "brand": "Topps",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
    "date": "2027-01-08",
    "name": "2026 Panini Donruss Elite Road to Women's World Cup",
    "sport": "Soccer",
@@ -221,6 +271,22 @@
    "name": "2026 Panini Sonic the Hedgehog Entertainment",
    "sport": "Non-sport",
    "brand": "Panini",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
+   "date": "2027-01-29",
+   "name": "2026-27 Upper Deck O-Pee-Chee Hockey",
+   "sport": "Hockey",
+   "brand": "Upper Deck",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
+   "date": "2027-01-29",
+   "name": "2026-27 Upper Deck SP Game Used Hockey",
+   "sport": "Hockey",
+   "brand": "Upper Deck",
    "source": "Cardsmiths Breaks release calendar",
    "faq": false
   }
