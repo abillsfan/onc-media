@@ -26,11 +26,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 MEDIA = os.path.join(HERE, "..")
 SITE = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/onc-website"
 BASE = "https://on-cards.com"
-V = "20261123read"  # style.css version tag; bump when style.css changes
-JS_V = "20261123logo"  # main.js version tag; bump when main.js changes
+V = "20261208tt"  # style.css version tag; bump when style.css changes
+JS_V = "20261208tt"  # main.js version tag; bump when main.js changes
 IMG_V = "20261024"  # logo/icon version tag; bump when the logo images change
 WHATNOT = "https://www.whatnot.com/invite/outta_nowhere_cards"
 FACEBOOK = "https://www.facebook.com/profile.php?id=61593196346193"
+TIKTOK = "https://www.tiktok.com/@outta_nowhere_cards"
 EBAY = "https://www.ebay.com/sch/i.html?_ssn=cwright181"
 TODAY = datetime.date.today().isoformat()
 e = html.escape
@@ -99,7 +100,7 @@ def page(path, title, desc, crumbs, body, og_image="/images/og-image.jpg", extra
     <div class="wrap footer-inner">
       <div>
         <strong>Outta Nowhere Cards</strong> · On-Cards.com<br>
-        <span class="handle">@outta_nowhere_cards</span> on Whatnot &amp; Facebook<br>
+        <span class="handle">@outta_nowhere_cards</span> on Whatnot, Facebook &amp; TikTok<br>
         <a href="mailto:info@on-cards.com">info@on-cards.com</a>
       </div>
       <nav class="footer-links" aria-label="More pages">
@@ -110,7 +111,7 @@ def page(path, title, desc, crumbs, body, og_image="/images/og-image.jpg", extra
       </nav>
       <div class="fine">
         &copy; <span id="year">2026</span> Outta Nowhere Cards. All rights reserved.<br>
-        Whatnot and Facebook are trademarks of their respective owners. ONC is an independent seller.
+        Whatnot, Facebook and TikTok are trademarks of their respective owners. ONC is an independent seller.
       </div>
     </div>
   </footer>
@@ -128,6 +129,7 @@ def cta(text="Catch the next break live on Whatnot"):
           <div class="btn-row center">
             <a class="btn btn-whatnot btn-lg js-whatnot" href="{WHATNOT}" target="_blank" rel="noopener"><span class="live-dot"></span> Follow on Whatnot</a>
             <a class="btn btn-blue btn-lg js-facebook" href="{FACEBOOK}" target="_blank" rel="noopener"><span>Follow on Facebook</span></a>
+            <a class="btn btn-tiktok btn-lg js-tiktok" href="{TIKTOK}" target="_blank" rel="noopener"><span>Follow on TikTok</span></a>
           </div>
         </div>"""
 
