@@ -7,10 +7,12 @@ sells out. Change nothing else on the site.
    (git clone --depth 1, generous timeout). git user "Claude" <noreply@anthropic.com> in both.
 2. In `site/releases.json`, collect every item that has a "topps" list and whose "date" (release date) is today or later.
    Each entry is {"format", "url", "soldout"}. If there are none, stop and change nothing.
-3. Load the built-in browser tools (ToolSearch query "mcp__remote-devices__Claude_Browser__", max_results 64).
-   Open https://www.topps.com/ with preview_start. If Topps shows a "not a robot" check, or the browser/Carl's PC
-   can't be reached, stop and change nothing (say so in the final line).
-4. Run `tools/topps_status.js` with javascript_tool on that tab, prepending
+3. Use Carl's own Chrome browser (Claude in Chrome), not the built-in browser pane (Topps blocks the pane with a robot
+   check). Load the tools in one ToolSearch call: "select:mcp__claude-in-chrome__tabs_context_mcp,mcp__claude-in-chrome__navigate,
+   mcp__claude-in-chrome__javascript_tool,mcp__claude-in-chrome__tabs_close_mcp". Call tabs_context_mcp (createIfEmpty true),
+   navigate a tab in Claude's group to https://www.topps.com/, and close that tab when done. If Topps shows a "not a robot"
+   check, or Chrome/the extension/Carl's PC can't be reached, stop and change nothing (say so in the final line).
+4. Run `tools/topps_status.js` with the Chrome javascript_tool on that tab, prepending
    `const HANDLES = [...];` with the part of each url after `/products/` (keep it URL-encoded, e.g. `%C2%AE`).
    It returns true (sold out), false (for sale) or an "error: ..." string per product.
 4b. Broken link repair: for any product whose result is an error AND whose fetched page title is "404" (or the fetch
