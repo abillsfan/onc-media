@@ -1,537 +1,538 @@
 {
- "note": "Hit reels waiting to post, oldest first. The 'ONC Hit Reel Drip' scheduled task posts the first unposted item whose post_after time has passed (items with no post_after post at the 8 PM-hour run).",
- "items": [
-  {
-   "show_date": "2026-10-25",
-   "file": "reels/2026-10-25-hit-ohtani-red.mp4",
-   "title": "Shohei Ohtani red foil, pulled live Sunday",
-   "caption": "(posted by hand)",
-   "posted_at": "2026-10-25T10:07-05:00",
-   "fb_video_id": "1267710788865516"
-  },
-  {
-   "show_date": "2026-10-25",
-   "file": "reels/2026-10-25-hit-anthony-red.mp4",
-   "title": "Roman Anthony red foil RC, pulled live Sunday",
-   "caption": "ROMAN ANTHONY 🔴 Red foil RC with the All-Star Rookie cup from Sunday's live show 🎄⚾\n2026 Topps Holiday Baseball, pulled live in the Red Sox spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#RomanAnthony #RedSox #ToppsHoliday #SportsCards #CardBreaks #Whatnot",
-   "posted_at": "2026-10-25T19:29-05:00",
-   "fb_video_id": "1692485762219543"
-  },
-  {
-   "show_date": "2026-10-25",
-   "file": "reels/2026-10-25-hit-trout-red.mp4",
-   "title": "Mike Trout red foil, pulled live Sunday",
-   "caption": "MIKE TROUT 🔴 Red foil parallel from Sunday's live show 🎄⚾\n2026 Topps Holiday Baseball, pulled live in the Angels spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#MikeTrout #Angels #ToppsHoliday #SportsCards #CardBreaks #Whatnot",
-   "posted_at": "2026-10-26T12:28-05:00",
-   "fb_video_id": "4569067586744195"
-  },
-  {
-   "show_date": "2026-10-25",
-   "file": "reels/2026-10-25-hit-misiorowski-blue.mp4",
-   "title": "Jacob Misiorowski blue sparkle RC, pulled live Sunday",
-   "caption": "JACOB MISIOROWSKI 🔵 Blue sparkle foil RC from Sunday's live show 🎄⚾\n2026 Topps Holiday Baseball, pulled live in the Brewers spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Misiorowski #Brewers #ToppsHoliday #SportsCards #CardBreaks #Whatnot",
-   "posted_at": "2026-10-26T19:28-05:00",
-   "fb_video_id": "1137637435411425"
-  },
-  {
-   "show_date": "2026-10-25",
-   "file": "reels/2026-10-25-hit-murakami-green.mp4",
-   "title": "Munetaka Murakami green foil RC, pulled live Sunday",
-   "caption": "MUNETAKA MURAKAMI 🟢 Green foil RC from Sunday's live show 🎄⚾\n2026 Topps Holiday Baseball, pulled live in the White Sox spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Murakami #WhiteSox #ToppsHoliday #SportsCards #CardBreaks #Whatnot",
-   "posted_at": "2026-10-27T19:28-05:00",
-   "fb_video_id": "1161132396441348"
-  },
-  {
-   "show_date": "2026-10-25",
-   "file": "reels/2026-10-25-hit-rafaela-relic.mp4",
-   "title": "Ceddanne Rafaela relic, pulled live Sunday",
-   "caption": "CEDDANNE RAFAELA 🧢 Game-used relic from Sunday's live show 🎄⚾\n2026 Topps Allen & Ginter, pulled live in the Red Sox spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Rafaela #RedSox #AllenAndGinter #SportsCards #CardBreaks #Whatnot",
-   "posted_at": "2026-10-28T12:28-05:00",
-   "fb_video_id": "1600421204628786"
-  },
-  {
-   "show_date": "2026-10-25",
-   "file": "reels/2026-10-25-hit-witt-red.mp4",
-   "title": "Bobby Witt Jr. red foil, pulled live Sunday",
-   "caption": "BOBBY WITT JR. 🔴 Red foil parallel from Sunday's live show 🎄⚾\n2026 Topps Holiday Baseball, pulled live in the Royals spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#BobbyWittJr #Royals #ToppsHoliday #SportsCards #CardBreaks #Whatnot",
-   "posted_at": "2026-10-28T19:28-05:00",
-   "fb_video_id": "1642885210919241"
-  },
-  {
-   "show_date": "2026-10-25",
-   "file": "reels/2026-10-25-hit-hernandez.mp4",
-   "title": "Kiké Hernández in the blue Santa suit, pulled live Sunday",
-   "caption": "KIKÉ HERNÁNDEZ 🎅 In the blue Santa suit from Sunday's live show 🎄⚾\n2026 Topps Holiday Baseball, pulled live in the Dodgers spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#KikeHernandez #Dodgers #ToppsHoliday #SportsCards #CardBreaks #Whatnot",
-   "posted_at": "2026-10-29T19:28-05:00",
-   "fb_video_id": "1543164280951384"
-  },
-  {
-   "show_date": "2026-10-25",
-   "file": "reels/2026-10-25-hit-soto.mp4",
-   "title": "Juan Soto with antlers and sleigh bells, pulled live Sunday",
-   "caption": "JUAN SOTO 🦌 Antlers and sleigh bells from Sunday's live show 🎄⚾\n2026 Topps Holiday Baseball, pulled live in the Mets spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#JuanSoto #Mets #ToppsHoliday #SportsCards #CardBreaks #Whatnot",
-   "posted_at": "2026-10-30T19:29-05:00",
-   "fb_video_id": "2267812473798824"
-  },
-  {
-   "show_date": "2026-10-29",
-   "file": "reels/2026-10-29-hit-okamoto-redemption.mp4",
-   "title": "Kazuma Okamoto Gold Mojo Auto redemption, pulled live on Whatnot",
-   "caption": "WAIT FOR IT... 👀 KAZUMA OKAMOTO 🟡 Bowman Rookies Mega Autograph Gold Mojo Refractor redemption, pulled live on Whatnot ⚾🔥\n2026 Bowman Chrome Baseball.\n\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\nMore at 👉 https://on-cards.com\n\nAny card. Any sport. Anytime.\n#KazumaOkamoto #BlueJays #BowmanChrome #SportsCards #CardBreaks #Whatnot",
-   "note": "Video-clip 'Wait For It' style with Carl's live callout + quiet lo-fi beat; Carl approved this one WITH sound (Oct 29 2026).",
-   "posted_at": "2026-10-31T19:29-05:00",
-   "fb_video_id": "29163445716621199"
-  },
-  {
-   "show_date": "2026-11-08",
-   "file": "reels/2026-11-08-hit-hurst-auto.mp4",
-   "title": "Ted Hurst Founding Era Ink RC auto /76, pulled live Sunday",
-   "caption": "TED HURST ✍️ Founding Era Ink rookie auto, #'d 05/76 from Sunday's live show 🏈🔥\n2026 Topps Heritage Football, pulled live in the NFC South spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#TedHurst #Buccaneers #ToppsHeritage #FootballCards #CardBreaks #Whatnot",
-   "posted_at": "2026-11-08T19:28-06:00",
-   "fb_video_id": "1761367311821315"
-  },
-  {
-   "show_date": "2026-11-08",
-   "file": "reels/2026-11-08-hit-lawrence-blue.mp4",
-   "title": "Trevor Lawrence Chrome blue refractor /150, pulled live Sunday",
-   "caption": "TREVOR LAWRENCE 🔵 Chrome blue refractor, #'d 134/150 from Sunday's live show 🎄🏈\n2026 Topps Holiday Football, pulled live in the Jaguars spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#TrevorLawrence #Jaguars #ToppsHoliday #ToppsChrome #CardBreaks #Whatnot",
-   "posted_at": "2026-11-09T12:28-06:00",
-   "fb_video_id": "2412647169553564"
-  },
-  {
-   "show_date": "2026-11-08",
-   "file": "reels/2026-11-08-hit-faulk-blue.mp4",
-   "title": "Keldric Faulk Chrome blue sparkle RC /150, pulled live Sunday",
-   "caption": "KELDRIC FAULK ✨ Chrome blue sparkle rookie, #'d 129/150 from Sunday's live show 🎄🏈\n2026 Topps Holiday Football, pulled live in the Titans spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#KeldricFaulk #Titans #ToppsHoliday #RookieCard #SportsCards #Whatnot",
-   "posted_at": "2026-11-09T19:28-06:00",
-   "fb_video_id": "3804782556341350"
-  },
-  {
-   "show_date": "2026-11-08",
-   "file": "reels/2026-11-08-hit-mayfield-blue.mp4",
-   "title": "Baker Mayfield Heritage blue refractor /150, pulled live Sunday",
-   "caption": "BAKER MAYFIELD 🔵 Heritage blue refractor, numbered to 150 from Sunday's live show 🏴‍☠️🏈\n2026 Topps Heritage Football, pulled live in the NFC South spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#BakerMayfield #Buccaneers #ToppsHeritage #Refractor #CardBreaks #Whatnot",
-   "posted_at": "2026-11-10T19:29-06:00",
-   "fb_video_id": "999944082512976"
-  },
-  {
-   "show_date": "2026-11-08",
-   "file": "reels/2026-11-08-hit-kittle-he25.mp4",
-   "title": "George Kittle Holiday HE-25, pulled live Sunday",
-   "caption": "GEORGE KITTLE 🎄 Holiday HE-25 from Sunday's live show — can you find the elf? 🧝🏈\n2026 Topps Holiday Football, pulled live in the 49ers spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#GeorgeKittle #49ers #ToppsHoliday #FootballCards #SportsCards #Whatnot",
-   "posted_at": "2026-11-11T12:29-06:00",
-   "fb_video_id": "2218793039070105"
-  },
-  {
-   "show_date": "2026-11-15",
-   "file": "reels/2026-11-15-hit-painter-ghost.mp4",
-   "title": "Andrew Painter Ghost parallel RC /50, pulled by Canon in a free pack",
-   "caption": "FREE PACK. KID PICKS IT. /50 ROOKIE. 🤯⚾\nCanon picked a pack from the Buyer's Givy on Sunday's live show and pulled the Andrew Painter Ghost parallel rookie, numbered 21/50! Congrats Canon & emeristic 🙌\n2026 Topps Update Series.\n\nFollow Outta Nowhere Cards so you catch the next one live 🔔\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#AndrewPainter #Phillies #ToppsUpdate #RookieCard #KidsCollectToo #Whatnot",
-   "posted_at": "2026-11-15T20:29-06:00",
-   "test": "music",
-   "fb_video_id": "1153771040568134"
-  },
-  {
-   "show_date": "2026-11-15",
-   "file": "reels/2026-11-15-hit-rumfield-blue.mp4",
-   "title": "TJ Rumfield Blue Rainbow foil RC /150, pulled live Sunday",
-   "caption": "TJ RUMFIELD 🔵 Blue Rainbow foil rookie, numbered 109/150 from Sunday's live show ⛰️⚾\n2026 Topps Update Series, pulled live in the Rockies spot.\n\nHit Follow 👊 more pulls like this coming outta nowhere\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#TJRumfield #Rockies #ToppsUpdate #RookieCard #CardBreaks #Whatnot",
-   "posted_at": "2026-11-16T20:29-06:00",
-   "fb_video_id": "1111303158567957"
-  },
-  {
-   "show_date": "2026-11-15",
-   "file": "reels/2026-11-15-hit-langford-relic.mp4",
-   "title": "Wyatt Langford player-worn relic, pulled live Sunday",
-   "caption": "WYATT LANGFORD 🧵 player-worn memorabilia relic from Sunday's live show ⚾🤠\n2026 Topps Update Series, pulled live in the Rangers spot.\n\nTap Follow 🔔 so the next break doesn't sneak up on you\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#WyattLangford #Rangers #ToppsUpdate #RelicCard #SportsCards #Whatnot",
-   "posted_at": "2026-11-17T20:29-06:00",
-   "fb_video_id": "1484851066945014"
-  },
-  {
-   "show_date": "2026-11-15",
-   "file": "reels/2026-11-15-hit-rodriguez-stat-stars.mp4",
-   "title": "Julio Rodriguez Stat Stars insert, pulled live Sunday",
-   "caption": "JULIO RODRÍGUEZ ⭐ Stat Stars insert from Sunday's live show 🔱⚾\n2026 Topps Update Series, pulled live in the Mariners spot.\n\nFollow Outta Nowhere Cards for more pulls like this 👊\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#JulioRodriguez #Mariners #ToppsUpdate #BaseballCards #CardBreaks #Whatnot",
-   "posted_at": "2026-11-18T20:28:44-06:00",
-   "fb_video_id": "1166645319034856"
-  },
-  {
-   "show_date": "2026-11-21",
-   "file": "reels/2026-11-21-hit-love-instinct.mp4",
-   "title": "Jeremiyah Love Instinct refractor RC, pulled live Saturday",
-   "caption": "JEREMIYAH LOVE 🐾 Instinct refractor RC from Saturday's live show!\n2026 Topps Chrome Football, pulled live in the Cardinals spot of our pick-your-team break 🔥\n\nHit Follow 🔔 so the next break doesn't sneak up on you\nEvery hit from Saturday 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#JeremiyahLove #Cardinals #ToppsChrome #RookieCard #CardBreaks #Whatnot",
-   "music": "music/trap-hype.mp3",
-   "post_after": "2026-11-23T13:00-06:00",
-   "posted_at": "2026-11-23T13:43:20-06:00",
-   "fb_video_id": "1158023270263024"
-  },
-  {
-   "show_date": "2026-11-21",
-   "file": "reels/2026-11-21-hit-iosivas-gold.mp4",
-   "title": "Andrei Iosivas Gold Refractor /50, pulled live Saturday",
-   "caption": "GOLD! 🥇 Andrei Iosivas Gold Refractor numbered 24/50 from Saturday's live show 🐯\n2026 Topps Chrome Football, pulled in the Bengals spot.\n\nFollow Outta Nowhere Cards for more pulls like this 👊\nAll of Saturday's hits 👉 https://on-cards.com/hits/\nCatch us live on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Bengals #AndreiIosivas #GoldRefractor #ToppsChromeFootball #SportsCards #Whatnot",
-   "music": "music/blues-rock-12.mp3",
-   "post_after": "2026-11-24T10:00-06:00",
-   "posted_at": "2026-11-24T10:43:44-06:00",
-   "fb_video_id": "1515160913765584"
-  },
-  {
-   "show_date": "2026-11-21",
-   "file": "reels/2026-11-21-hit-tate-ball-of-duty.mp4",
-   "title": "Carnell Tate Ball of Duty RC, pulled live Saturday",
-   "caption": "Titans fans, this one's for y'all ⚔️ CARNELL TATE Ball of Duty rookie from Saturday's live show.\n2026 Topps Chrome Football, Titans spot.\n\nTap Follow so you catch the next rip live 🔔\nMore Saturday hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#CarnellTate #Titans #ToppsChrome #BallOfDuty #RookieCards #CardBreaks",
-   "music": "music/stomp-clap-rock.mp3",
-   "post_after": "2026-11-24T21:00-06:00",
-   "posted_at": "2026-11-24T21:43:52-06:00",
-   "fb_video_id": "2415816492496444"
-  },
-  {
-   "show_date": "2026-11-21",
-   "file": "reels/2026-11-21-hit-mccaffrey-serenity.mp4",
-   "title": "Christian McCaffrey Serenity insert, pulled live Saturday",
-   "caption": "CMC in the Serenity insert 😮‍💨 Christian McCaffrey out of Saturday's 2026 Topps Chrome Football break, 49ers spot.\n\nNot following yet? Hit Follow and ride with us 👊\nSee every Saturday pull 👉 https://on-cards.com/hits/\nNext break 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#49ers #ChristianMcCaffrey #ToppsChrome #FootballCards #SportsCards #Whatnot",
-   "music": "music/action-sport-rock.mp3",
-   "post_after": "2026-11-25T09:00-06:00",
-   "posted_at": "2026-11-25T09:43:20-06:00",
-   "fb_video_id": "1687349626383264"
-  },
-  {
-   "show_date": "2026-11-21",
-   "file": "reels/2026-11-21-hit-cameron-aqua.mp4",
-   "title": "Josh Cameron Aqua Refractor RC /199, pulled live Saturday",
-   "caption": "Teal on teal 🌊 Josh Cameron Aqua Refractor rookie, numbered 163/199, from Saturday's live show.\n2026 Topps Chrome Football, Jaguars spot 🐆\n\nFollow the Page so the next one doesn't slip past you 🔔\nSaturday's full hit list 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Jaguars #JoshCameron #AquaRefractor #RookieCard #ToppsChromeFootball #CardBreaks",
-   "music": "music/trap-action.mp3",
-   "post_after": "2026-11-25T15:00-06:00",
-   "posted_at": "2026-11-25T15:43:33-06:00",
-   "fb_video_id": "1132447189638465"
-  },
-  {
-   "show_date": "2026-11-21",
-   "file": "reels/2026-11-21-hit-nacua-all-chrome.mp4",
-   "title": "Puka Nacua All Chrome Team, pulled live Saturday",
-   "caption": "PUKA 🐏 Nacua on the All Chrome Team insert, straight out of Saturday's live show.\n2026 Topps Chrome Football, Rams spot.\n\nHit Follow for more Chrome coming off the table 👊\nAll Saturday hits 👉 https://on-cards.com/hits/\nJump in a break 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Rams #PukaNacua #AllChromeTeam #ToppsChrome #SportsCards #Whatnot",
-   "music": "music/blues-rock-09.mp3",
-   "post_after": "2026-11-26T09:00-06:00",
-   "posted_at": "2026-11-26T09:43:19-06:00",
-   "fb_video_id": "1125828133397122"
-  },
-  {
-   "show_date": "2026-11-21",
-   "file": "reels/2026-11-21-hit-branch-destiny.mp4",
-   "title": "Zachariah Branch Destiny RC, pulled live Saturday",
-   "caption": "Destiny calling ✨ ZACHARIAH BRANCH Destiny rookie from Saturday's live show.\n2026 Topps Chrome Football, pulled in the Falcons spot.\n\nFollow Outta Nowhere Cards so you don't miss the next one 🔔\nSaturday's hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Falcons #ZachariahBranch #Destiny #RookieCards #ToppsChromeFootball #CardBreaks",
-   "music": "music/stomp-percussion.mp3",
-   "post_after": "2026-11-26T14:00-06:00",
-   "posted_at": "2026-11-26T14:43:46-06:00",
-   "fb_video_id": "2409719686233835"
-  },
-  {
-   "show_date": "2026-11-21",
-   "file": "reels/2026-11-21-hit-dart-serenity.mp4",
-   "title": "Jaxson Dart Serenity insert, pulled live Saturday",
-   "caption": "Giants spot came through 🗽 Jaxson Dart Serenity insert from Saturday's 2026 Topps Chrome Football break.\n\nGo ahead and hit Follow, the next break comes outta nowhere 😉\nEvery Saturday hit 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Giants #JaxsonDart #ToppsChrome #Serenity #FootballCards #Whatnot",
-   "music": "music/trap-hype.mp3",
-   "post_after": "2026-11-27T14:00-06:00",
-   "posted_at": "2026-11-27T14:43-06:00",
-   "fb_video_id": "1874153703766855"
-  },
-  {
-   "show_date": "2026-11-21",
-   "file": "reels/2026-11-21-hit-walker-ball-of-duty.mp4",
-   "title": "Kenneth Walker III Ball of Duty, pulled live Saturday",
-   "caption": "Chiefs Kingdom 👑 Kenneth Walker III Ball of Duty insert, pulled live in Saturday's 2026 Topps Chrome Football break.\n\nFollow for more pulls straight off the table 👊\nSee the whole Saturday haul 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Chiefs #KennethWalker #BallOfDuty #ToppsChromeFootball #SportsCards #CardBreaks",
-   "music": "music/stomp-clap-rock.mp3",
-   "post_after": "2026-11-27T19:00-06:00",
-   "posted_at": "2026-11-27T19:43:39-06:00",
-   "fb_video_id": "1487973133339140"
-  },
-  {
-   "show_date": "2026-11-21",
-   "file": "reels/2026-11-21-hit-brazzell-destiny.mp4",
-   "title": "Chris Brazzell II Destiny RC, pulled live Saturday",
-   "caption": "Keep Pounding 🐾 Chris Brazzell II Destiny rookie from Saturday's live show, Panthers spot.\n2026 Topps Chrome Football.\n\nTap Follow 🔔 and catch the next rip live\nSaturday hit list 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Panthers #ChrisBrazzell #Destiny #ToppsChrome #RookieCard #Whatnot",
-   "music": "music/blues-rock-12.mp3",
-   "post_after": "2026-11-28T09:00-06:00",
-   "posted_at": "2026-11-28T09:44-06:00",
-   "fb_video_id": "1112603654922282"
-  },
-  {
-   "show_date": "2026-11-21",
-   "file": "reels/2026-11-21-hit-jacobs-activators.mp4",
-   "title": "Josh Jacobs Activators insert, pulled live Saturday",
-   "caption": "Packers spot activated 🧀 Josh Jacobs Activators insert from Saturday's 2026 Topps Chrome Football break.\n\nFollow Outta Nowhere Cards for more hits like this one 👊\nAll Saturday hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Packers #JoshJacobs #Activators #ToppsChromeFootball #FootballCards #CardBreaks",
-   "music": "music/action-sport-rock.mp3",
-   "post_after": "2026-11-28T15:00-06:00",
-   "posted_at": "2026-11-28T15:43:52-06:00",
-   "fb_video_id": "29720471684310086"
-  },
-  {
-   "show_date": "2026-11-21",
-   "file": "reels/2026-11-21-hit-thomas-instinct.mp4",
-   "title": "Brian Thomas Jr. Instinct insert, pulled live Saturday",
-   "caption": "BTJ 🐆 Brian Thomas Jr. Instinct insert out of Saturday's live show, Jaguars spot.\n2026 Topps Chrome Football.\n\nLast Chrome reel from Saturday! Hit Follow so you're there for the next break 🔔\nEvery Saturday hit 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Jaguars #BrianThomasJr #Instinct #ToppsChrome #SportsCards #Whatnot",
-   "music": "music/trap-action.mp3",
-   "post_after": "2026-11-29T11:00-06:00",
-   "posted_at": "2026-11-29T11:44-06:00",
-   "fb_video_id": "3086554158362033"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-griffin-blue-wave.mp4",
-   "title": "Konnor Griffin Chrome Blue Wave /150, pulled live Sunday",
-   "caption": "KONNOR GRIFFIN 🏴‍☠️ Chrome Blue Wave numbered to 150, from Sunday's live show!\n2026 Topps Pro Debut, Altoona Curve, Pirates spot.\n\nHit Follow 🔔 so you catch the next prospect rip live\nAll of Sunday's hits 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Pirates #KonnorGriffin #ToppsProDebut #BlueWave #ProspectCards #CardBreaks",
-   "music": "music/trap-hype.mp3",
-   "post_after": "2026-11-29T15:20-06:00",
-   "posted_at": "2026-11-29T15:44-06:00",
-   "fb_video_id": "1181161590942617"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-de-vries-blue-auto.mp4",
-   "title": "Leo De Vries Blue Refractor auto /150, pulled live Sunday",
-   "caption": "INK! ✍️ Leo De Vries Chrome Blue Refractor autograph, numbered 068/150, from Sunday's live show.\n2026 Topps Pro Debut, Midland RockHounds, A's spot.\n\nFollow Outta Nowhere Cards for more autos like this 👊\nEvery Sunday pull 👉 https://on-cards.com/hits/\nCatch us live on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Athletics #LeoDeVries #ToppsProDebut #AutographCards #BlueRefractor #Whatnot",
-   "music": "music/stomp-clap-rock.mp3",
-   "post_after": "2026-11-30T10:10-06:00",
-   "posted_at": "2026-11-30T12:44-06:00",
-   "fb_video_id": "1645553387349235"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-reimer-aqua-auto.mp4",
-   "title": "Jacob Reimer Aqua auto /75, pulled live Sunday",
-   "caption": "Mets fans 🍎 Jacob Reimer Aqua autograph numbered 23/75, straight out of Sunday's live show.\n2026 Topps Pro Debut, Binghamton Rumble Ponies.\n\nNot following yet? Tap Follow and ride with us 🔔\nSunday's full hit list 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Mets #JacobReimer #ToppsProDebut #AquaAuto #ProspectCards #SportsCards",
-   "music": "music/action-sport-rock.mp3",
-   "post_after": "2026-11-30T15:35-06:00",
-   "posted_at": "2026-11-30T15:54-06:00",
-   "fb_video_id": "1868499067487961"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-culpepper-blue-wave.mp4",
-   "title": "Kaelen Culpepper Chrome Blue Wave /150, pulled live Sunday",
-   "caption": "Blue Wave 🌊 Kaelen Culpepper numbered 081/150 from Sunday's 2026 Topps Pro Debut break.\nWichita Wind Surge, Twins spot.\n\nFollow the Page so the next one doesn't slip past you 👊\nMore Sunday hits 👉 https://on-cards.com/hits/\nJump in a break 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Twins #KaelenCulpepper #ToppsChrome #ProDebut #BlueWave #CardBreaks",
-   "music": "music/blues-rock-12.mp3",
-   "post_after": "2026-12-01T12:05-06:00",
-   "posted_at": "2026-12-01T12:44-06:00",
-   "fb_video_id": "40342891255354919"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-shields-auto.mp4",
-   "title": "David Shields foil auto /15, pulled live Sunday",
-   "caption": "Only 15 of these exist 😮‍💨 David Shields foil autograph, numbered 05/15, from Sunday's live show.\n2026 Topps Pro Debut, Columbia Fireflies, Royals spot.\n\nGo ahead and hit Follow, the next break comes outta nowhere 😉\nSee every Sunday pull 👉 https://on-cards.com/hits/\nNext break 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Royals #DavidShields #ToppsProDebut #NumberedAuto #ProspectCards #Whatnot",
-   "music": "music/trap-action.mp3",
-   "post_after": "2026-12-01T20:15-06:00",
-   "posted_at": "2026-12-01T20:43-06:00",
-   "fb_video_id": "2960489781016350"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-russell-purple-auto.mp4",
-   "title": "AJ Russell Purple auto /299, pulled live Sunday",
-   "caption": "Purple ink 💜 AJ Russell autograph numbered 074/299 out of Sunday's 2026 Topps Pro Debut break.\nACL Rangers, Rangers spot. The ex-Tennessee arm touches 98 🔥\n\nTap Follow 🔔 and catch the next rip live\nSunday hit list 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Rangers #AJRussell #ToppsProDebut #PurpleAuto #Vols #CardBreaks",
-   "music": "music/stomp-percussion.mp3",
-   "post_after": "2026-12-02T09:40-06:00",
-   "posted_at": "2026-12-02T09:43-06:00",
-   "fb_video_id": "2245156236432668"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-southisene-auto.mp4",
-   "title": "Tate Southisene foil auto /175, pulled live Sunday",
-   "caption": "Braves Country 🪓 Tate Southisene foil autograph, numbered 085/175, from Sunday's live show.\n2026 Topps Pro Debut, Augusta GreenJackets.\n\nFollow for more pulls straight off the table 👊\nEvery Sunday hit 👉 https://on-cards.com/hits/\nCatch the next one on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Braves #TateSouthisene #ToppsProDebut #AutographCards #ProspectCards #SportsCards",
-   "music": "music/blues-rock-09.mp3",
-   "post_after": "2026-12-02T14:25-06:00",
-   "posted_at": "2026-12-02T14:43:59-06:00",
-   "fb_video_id": "29860931826853155"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-suarez-auto.mp4",
-   "title": "Santiago Suarez autograph, pulled live Sunday",
-   "caption": "Rays spot got ink ✍️ Santiago Suarez autograph from Sunday's 2026 Topps Pro Debut break.\nDurham Bulls on the front 🐂\n\nHit Follow so the next auto doesn't sneak up on you 🔔\nAll Sunday hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Rays #SantiagoSuarez #ToppsProDebut #Autograph #DurhamBulls #CardBreaks",
-   "music": "music/trap-hype.mp3",
-   "post_after": "2026-12-03T11:30-06:00",
-   "posted_at": "2026-12-03T11:43:55-06:00",
-   "fb_video_id": "2562156304253138"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-caldwell-auto.mp4",
-   "title": "Slade Caldwell autograph, pulled live Sunday",
-   "caption": "D-backs spot got ink ✍️ Slade Caldwell autograph out of Sunday's live show.\n2026 Topps Pro Debut, Hillsboro Hops.\n\nFollow Outta Nowhere Cards so you don't miss the next one 🔔\nSunday's hits 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Dbacks #SladeCaldwell #ToppsProDebut #Autograph #ProspectCards #Whatnot",
-   "music": "music/action-sport-rock.mp3",
-   "post_after": "2026-12-03T19:50-06:00",
-   "posted_at": "2026-12-03T20:42:52-06:00",
-   "fb_video_id": "1444971167721068"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-neville-blue-wave.mp4",
-   "title": "Mason Neville Chrome Blue Wave /150, pulled live Sunday",
-   "caption": "Mason Neville in Blue Wave 🌊 numbered 138/150, from Sunday's live show.\n2026 Topps Pro Debut, Daytona Tortugas, Reds spot.\n\nTap Follow, more Chrome coming off the table 👊\nSunday's full haul 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Reds #MasonNeville #ToppsChrome #ProDebut #BlueWave #SportsCards",
-   "music": "music/stomp-clap-rock.mp3",
-   "post_after": "2026-12-04T10:45-06:00",
-   "posted_at": "2026-12-04T11:43-06:00",
-   "fb_video_id": "1476692300573317"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-taylor-blue-wave.mp4",
-   "title": "Devin Taylor Chrome Blue Wave /150, pulled live Sunday",
-   "caption": "Devin Taylor Blue Wave numbered 34/150 💙 out of Sunday's 2026 Topps Pro Debut break.\nStockton Ports, A's spot.\n\nFollow the Page 🔔 so the next break doesn't sneak up on you\nEvery Sunday pull 👉 https://on-cards.com/hits/\nJump in a break 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Athletics #DevinTaylor #ToppsChrome #ProDebut #BlueWave #CardBreaks",
-   "music": "music/blues-rock-12.mp3",
-   "post_after": "2026-12-04T15:55-06:00",
-   "posted_at": "2026-12-04T16:43:39-06:00",
-   "fb_video_id": "1814893436415252"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-jump-refractor.mp4",
-   "title": "Gage Jump Chrome Refractor /199, pulled live Sunday",
-   "caption": "Shine on ✨ Gage Jump Chrome Refractor numbered 134/199 from Sunday's live show.\n2026 Topps Pro Debut, Midland RockHounds, A's spot.\n\nHit Follow for more prospect pulls 👊\nMore Sunday hits 👉 https://on-cards.com/hits/\nCatch us live 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Athletics #GageJump #ToppsChrome #Refractor #ProspectCards #Whatnot",
-   "music": "music/trap-action.mp3",
-   "post_after": "2026-12-05T12:20-06:00",
-   "posted_at": "2026-12-05T12:43:09-06:00",
-   "fb_video_id": "4476364405962274"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-pitre-refractor.mp4",
-   "title": "Émilien Pitre Chrome Refractor /199, pulled live Sunday",
-   "caption": "Émilien Pitre Chrome Refractor, numbered 098/199 🔥 from Sunday's 2026 Topps Pro Debut break.\nBowling Green Hot Rods, Rays spot.\n\nNot following yet? Hit Follow, shows drop outta nowhere 😉\nSunday hit list 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Rays #EmilienPitre #ToppsChrome #Refractor #ProDebut #SportsCards",
-   "music": "music/stomp-percussion.mp3",
-   "post_after": "2026-12-05T19:35-06:00",
-   "posted_at": "2026-12-05T19:43:06-06:00",
-   "fb_video_id": "1117740537921947"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-belyeu-foil.mp4",
-   "title": "Max Belyeu foil /175, pulled live Sunday",
-   "caption": "Hook 'em 🤘 Ex-Longhorn Max Belyeu foil parallel numbered 165/175, from Sunday's live show.\n2026 Topps Pro Debut, Spokane Indians, Rockies spot.\n\nFollow Outta Nowhere Cards for more like this 🔔\nAll of Sunday's hits 👉 https://on-cards.com/hits/\nNext break 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Rockies #MaxBelyeu #ToppsProDebut #Numbered #ProspectCards #CardBreaks",
-   "music": "music/blues-rock-09.mp3",
-   "post_after": "2026-12-06T09:55-06:00",
-   "posted_at": "2026-12-06T10:43:07-06:00",
-   "fb_video_id": "2151268862446871"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-neville-refractor.mp4",
-   "title": "Mason Neville Chrome Refractor /199, pulled live Sunday",
-   "caption": "Two Mason Nevilles in one show 👀 This one's the Chrome Refractor, numbered 102/199, from Sunday's 2026 Topps Pro Debut break.\nReds spot.\n\nTap Follow so you're there for the next one 🔔\nEvery Sunday hit 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Reds #MasonNeville #Refractor #ToppsChrome #ProDebut #Whatnot",
-   "music": "music/trap-hype.mp3",
-   "post_after": "2026-12-06T14:40-06:00",
-   "posted_at": "2026-12-06T14:42-06:00",
-   "fb_video_id": "1172858015300092"
-  },
-  {
-   "show_date": "2026-11-22",
-   "file": "reels/2026-11-22-hit-severino-foil.mp4",
-   "title": "Jhonny Severino foil parallel, pulled live Sunday",
-   "caption": "Last one from Sunday 🏴‍☠️ Jhonny Severino foil parallel, out of our 2026 Topps Pro Debut break.\nBradenton Marauders, Pirates spot.\n\nFollow the Page so the next break doesn't slip by 👊\nSunday's whole haul 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Pirates #JhonnySeverino #ToppsProDebut #ProspectCards #SportsCards #CardBreaks",
-   "music": "music/stomp-clap-rock.mp3",
-   "post_after": "2026-12-07T11:15-06:00",
-   "posted_at": "2026-12-07T11:43:18-06:00",
-   "fb_video_id": "1542125661070618"
-  },
-  {
-   "show_date": "2026-11-26",
-   "file": "reels/2026-11-26-hit-darnold-refractor.mp4",
-   "title": "Sam Darnold 2018 Chrome Football SSP case hit, pulled live Thursday",
-   "caption": "CASE HIT 🚨 Sam Darnold 2018 Chrome Football throwback SSP from Thursday's 2026 Topps Chrome Football break. Only 5 players on this insert, about 1 in every 15 hobby cases.\nJets spot.\n\nHit Follow 🔔 so you're live for the next one\nThursday's hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#SamDarnold #ToppsChrome #CaseHit #SSP #SportsCards #CardBreaks",
-   "music": "music/trap-action.mp3",
-   "post_after": "2026-12-07T15:20-06:00",
-   "posted_at": "2026-12-07T15:43:00-06:00",
-   "fb_video_id": "1863668998097804"
-  },
-  {
-   "show_date": "2026-11-26",
-   "file": "reels/2026-11-26-hit-muhammad-orange-auto.mp4",
-   "title": "Malik Muhammad Orange Wave auto /25, pulled live Thursday",
-   "caption": "Thanksgiving came with an autograph 🦃✍️ Malik Muhammad Orange Wave refractor auto, numbered 18/25, from Thursday's 2026 Topps Chrome Football break.\nBears spot.\n\nHit Follow 🔔 so the next break doesn't sneak up on you\nThursday's hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Bears #MalikMuhammad #ToppsChrome #RookieAuto #SportsCards #CardBreaks",
-   "music": "music/blues-rock-09.mp3",
-   "post_after": "2026-12-08T10:30-06:00",
-   "posted_at": "2026-12-08T10:42-06:00",
-   "fb_video_id": "1543216144303231"
-  },
-  {
-   "show_date": "2026-11-26",
-   "file": "reels/2026-11-26-hit-mendoza-instinct.mp4",
-   "title": "Fernando Mendoza Instinct RC, pulled live Thursday",
-   "caption": "Raider Nation, this one's for you 🏴‍☠️ Fernando Mendoza Instinct insert rookie, out of Thursday's 2026 Topps Chrome Football break.\nRaiders spot.\n\nFollow Outta Nowhere Cards for more pulls like this 👊\nAll of Thursday's hits 👉 https://on-cards.com/hits/\nNext break 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Raiders #FernandoMendoza #ToppsChrome #RookieCards #CardBreaks #SportsCards",
-   "music": "music/trap-hype.mp3",
-   "post_after": "2026-12-08T20:00-06:00",
-   "posted_at": "2026-12-08T20:42:58-06:00",
-   "fb_video_id": "2041331407271076"
-  },
-  {
-   "show_date": "2026-11-26",
-   "file": "reels/2026-11-26-hit-allen-refractor.mp4",
-   "title": "CJ Allen refractor /10, pulled live Thursday",
-   "caption": "Only 10 of these exist 👀 CJ Allen rookie refractor numbered 04/10, pulled in Thursday's 2026 Topps Chrome Football break.\nColts spot.\n\nNot following yet? Tap Follow, shows drop outta nowhere 😉\nThursday's full haul 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Colts #CJAllen #ToppsChrome #NumberedCards #SportsCards #CardBreaks",
-   "music": "music/action-sport-rock.mp3",
-   "post_after": "2026-12-09T13:10-06:00",
-   "posted_at": "2026-12-09T13:43-06:00",
-   "fb_video_id": "29396042290038701"
-  },
-  {
-   "show_date": "2026-11-26",
-   "file": "reels/2026-11-26-hit-bell-green-wave.mp4",
-   "title": "Skyler Bell Green Wave RC, pulled live Thursday",
-   "caption": "Bills Mafia, look at that shine 💚 Skyler Bell Green Wave refractor rookie from Thursday's 2026 Topps Chrome Football break.\nBills spot.\n\nFollow the Page so you catch the next one live 🔔\nEvery Thursday hit 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#BillsMafia #SkylerBell #ToppsChrome #RookieCards #CardBreaks #SportsCards",
-   "music": "music/stomp-percussion.mp3",
-   "post_after": "2026-12-09T19:45-06:00",
-   "posted_at": "2026-12-09T20:42-06:00",
-   "fb_video_id": "1482903937151828"
-  },
-  {
-   "show_date": "2026-11-28",
-   "file": "reels/2026-11-28-hit-bigsby-lightboard.mp4",
-   "title": "Tank Bigsby Lightboard Logo SP, pulled live Saturday",
-   "caption": "LIGHTBOARD 🚨💡 Tank Bigsby Lightboard Logo variation, out of Saturday's 2026 Topps Chrome Football blasters. Look at that lit-up Eagles logo behind him. Topps' pack odds work out to about 1 of these per 4 CASES of value boxes, and you won't find them in hobby boxes at all.\nEagles spot.\n\nHit Follow 🔔 so you're live when the next one drops\nSaturday's hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#FlyEaglesFly #TankBigsby #ToppsChrome #Lightboard #ShortPrint #SportsCards",
-   "music": "music/trap-action.mp3",
-   "post_after": "2026-11-28T19:40-06:00",
-   "posted_at": "2026-11-28T19:44:01-06:00",
-   "fb_video_id": "3018672881800238"
-  },
-  {
-   "show_date": "2026-11-28",
-   "file": "reels/2026-11-28-hit-mendoza-instinct.mp4",
-   "title": "Fernando Mendoza Instinct RC, pulled live Saturday",
-   "caption": "Mendoza again 🏴‍☠️ Second Fernando Mendoza Instinct rookie insert this week, this one from Saturday's 2026 Topps Chrome Football break.\nRaiders spot.\n\nTap Follow, shows drop outta nowhere 😉\nAll of Saturday's hits 👉 https://on-cards.com/hits/\nNext break 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#RaiderNation #FernandoMendoza #ToppsChrome #RookieCards #CardBreaks #Whatnot",
-   "music": "music/blues-rock-12.mp3",
-   "post_after": "2026-12-10T11:05-06:00",
-   "posted_at": "2026-12-10T11:42-06:00",
-   "fb_video_id": "1496544812415366"
-  },
-  {
-   "show_date": "2026-11-28",
-   "file": "reels/2026-11-28-hit-williams-green-leather.mp4",
-   "title": "Jameson Williams Green Leather /99, pulled live Saturday",
-   "caption": "One Pride 🦁💚 Jameson Williams Football Leather Green parallel numbered 85/99, from Saturday's 2026 Topps Chrome Football break. Value-box exclusive.\nLions spot.\n\nFollow Outta Nowhere Cards for more pulls like this 👊\nSaturday's full haul 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#OnePride #JamesonWilliams #ToppsChrome #Numbered #SportsCards #CardBreaks",
-   "music": "music/stomp-clap-rock.mp3",
-   "post_after": "2026-12-10T16:30-06:00",
-   "posted_at": "2026-12-10T16:43:07-06:00",
-   "fb_video_id": "2434039204067063"
-  },
-  {
-   "show_date": "2026-11-28",
-   "file": "reels/2026-11-28-hit-porter-blue-wave.mp4",
-   "title": "Joey Porter Jr. Blue Ray Wave /150, pulled live Saturday",
-   "caption": "Tilt it and watch it move 🌊 Joey Porter Jr. Blue Ray Wave refractor numbered 053/150, from Saturday's 2026 Topps Chrome Football break.\nSteelers spot.\n\nHit Follow 🔔 so the next break doesn't sneak up on you\nEvery Saturday hit 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#HereWeGo #JoeyPorterJr #ToppsChrome #Refractor #Numbered #CardBreaks",
-   "music": "music/trap-hype.mp3",
-   "post_after": "2026-12-11T10:20-06:00",
-   "posted_at": null
-  },
-  {
-   "show_date": "2026-11-28",
-   "file": "reels/2026-11-28-hit-johnson-blue-leather.mp4",
-   "title": "Juwan Johnson Blue Leather /150, pulled live Saturday",
-   "caption": "Who Dat 🔵⚜️ Juwan Johnson Football Leather Blue parallel numbered 093/150, from Saturday's 2026 Topps Chrome Football break.\nSaints spot.\n\nFollow the Page so you catch the next one live 🔔\nSaturday's hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#WhoDat #JuwanJohnson #ToppsChrome #Numbered #SportsCards #CardBreaks",
-   "music": "music/action-sport-rock.mp3",
-   "post_after": "2026-12-11T18:50-06:00",
-   "posted_at": null
-  }
- ]
+  "note": "Hit reels waiting to post, oldest first. The 'ONC Hit Reel Drip' scheduled task posts the first unposted item whose post_after time has passed (items with no post_after post at the 8 PM-hour run).",
+  "items": [
+    {
+      "show_date": "2026-10-25",
+      "file": "reels/2026-10-25-hit-ohtani-red.mp4",
+      "title": "Shohei Ohtani red foil, pulled live Sunday",
+      "caption": "(posted by hand)",
+      "posted_at": "2026-10-25T10:07-05:00",
+      "fb_video_id": "1267710788865516"
+    },
+    {
+      "show_date": "2026-10-25",
+      "file": "reels/2026-10-25-hit-anthony-red.mp4",
+      "title": "Roman Anthony red foil RC, pulled live Sunday",
+      "caption": "ROMAN ANTHONY 🔴 Red foil RC with the All-Star Rookie cup from Sunday's live show 🎄⚾\n2026 Topps Holiday Baseball, pulled live in the Red Sox spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#RomanAnthony #RedSox #ToppsHoliday #SportsCards #CardBreaks #Whatnot",
+      "posted_at": "2026-10-25T19:29-05:00",
+      "fb_video_id": "1692485762219543"
+    },
+    {
+      "show_date": "2026-10-25",
+      "file": "reels/2026-10-25-hit-trout-red.mp4",
+      "title": "Mike Trout red foil, pulled live Sunday",
+      "caption": "MIKE TROUT 🔴 Red foil parallel from Sunday's live show 🎄⚾\n2026 Topps Holiday Baseball, pulled live in the Angels spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#MikeTrout #Angels #ToppsHoliday #SportsCards #CardBreaks #Whatnot",
+      "posted_at": "2026-10-26T12:28-05:00",
+      "fb_video_id": "4569067586744195"
+    },
+    {
+      "show_date": "2026-10-25",
+      "file": "reels/2026-10-25-hit-misiorowski-blue.mp4",
+      "title": "Jacob Misiorowski blue sparkle RC, pulled live Sunday",
+      "caption": "JACOB MISIOROWSKI 🔵 Blue sparkle foil RC from Sunday's live show 🎄⚾\n2026 Topps Holiday Baseball, pulled live in the Brewers spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Misiorowski #Brewers #ToppsHoliday #SportsCards #CardBreaks #Whatnot",
+      "posted_at": "2026-10-26T19:28-05:00",
+      "fb_video_id": "1137637435411425"
+    },
+    {
+      "show_date": "2026-10-25",
+      "file": "reels/2026-10-25-hit-murakami-green.mp4",
+      "title": "Munetaka Murakami green foil RC, pulled live Sunday",
+      "caption": "MUNETAKA MURAKAMI 🟢 Green foil RC from Sunday's live show 🎄⚾\n2026 Topps Holiday Baseball, pulled live in the White Sox spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Murakami #WhiteSox #ToppsHoliday #SportsCards #CardBreaks #Whatnot",
+      "posted_at": "2026-10-27T19:28-05:00",
+      "fb_video_id": "1161132396441348"
+    },
+    {
+      "show_date": "2026-10-25",
+      "file": "reels/2026-10-25-hit-rafaela-relic.mp4",
+      "title": "Ceddanne Rafaela relic, pulled live Sunday",
+      "caption": "CEDDANNE RAFAELA 🧢 Game-used relic from Sunday's live show 🎄⚾\n2026 Topps Allen & Ginter, pulled live in the Red Sox spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Rafaela #RedSox #AllenAndGinter #SportsCards #CardBreaks #Whatnot",
+      "posted_at": "2026-10-28T12:28-05:00",
+      "fb_video_id": "1600421204628786"
+    },
+    {
+      "show_date": "2026-10-25",
+      "file": "reels/2026-10-25-hit-witt-red.mp4",
+      "title": "Bobby Witt Jr. red foil, pulled live Sunday",
+      "caption": "BOBBY WITT JR. 🔴 Red foil parallel from Sunday's live show 🎄⚾\n2026 Topps Holiday Baseball, pulled live in the Royals spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#BobbyWittJr #Royals #ToppsHoliday #SportsCards #CardBreaks #Whatnot",
+      "posted_at": "2026-10-28T19:28-05:00",
+      "fb_video_id": "1642885210919241"
+    },
+    {
+      "show_date": "2026-10-25",
+      "file": "reels/2026-10-25-hit-hernandez.mp4",
+      "title": "Kiké Hernández in the blue Santa suit, pulled live Sunday",
+      "caption": "KIKÉ HERNÁNDEZ 🎅 In the blue Santa suit from Sunday's live show 🎄⚾\n2026 Topps Holiday Baseball, pulled live in the Dodgers spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#KikeHernandez #Dodgers #ToppsHoliday #SportsCards #CardBreaks #Whatnot",
+      "posted_at": "2026-10-29T19:28-05:00",
+      "fb_video_id": "1543164280951384"
+    },
+    {
+      "show_date": "2026-10-25",
+      "file": "reels/2026-10-25-hit-soto.mp4",
+      "title": "Juan Soto with antlers and sleigh bells, pulled live Sunday",
+      "caption": "JUAN SOTO 🦌 Antlers and sleigh bells from Sunday's live show 🎄⚾\n2026 Topps Holiday Baseball, pulled live in the Mets spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#JuanSoto #Mets #ToppsHoliday #SportsCards #CardBreaks #Whatnot",
+      "posted_at": "2026-10-30T19:29-05:00",
+      "fb_video_id": "2267812473798824"
+    },
+    {
+      "show_date": "2026-10-29",
+      "file": "reels/2026-10-29-hit-okamoto-redemption.mp4",
+      "title": "Kazuma Okamoto Gold Mojo Auto redemption, pulled live on Whatnot",
+      "caption": "WAIT FOR IT... 👀 KAZUMA OKAMOTO 🟡 Bowman Rookies Mega Autograph Gold Mojo Refractor redemption, pulled live on Whatnot ⚾🔥\n2026 Bowman Chrome Baseball.\n\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\nMore at 👉 https://on-cards.com\n\nAny card. Any sport. Anytime.\n#KazumaOkamoto #BlueJays #BowmanChrome #SportsCards #CardBreaks #Whatnot",
+      "note": "Video-clip 'Wait For It' style with Carl's live callout + quiet lo-fi beat; Carl approved this one WITH sound (Oct 29 2026).",
+      "posted_at": "2026-10-31T19:29-05:00",
+      "fb_video_id": "29163445716621199"
+    },
+    {
+      "show_date": "2026-11-08",
+      "file": "reels/2026-11-08-hit-hurst-auto.mp4",
+      "title": "Ted Hurst Founding Era Ink RC auto /76, pulled live Sunday",
+      "caption": "TED HURST ✍️ Founding Era Ink rookie auto, #'d 05/76 from Sunday's live show 🏈🔥\n2026 Topps Heritage Football, pulled live in the NFC South spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#TedHurst #Buccaneers #ToppsHeritage #FootballCards #CardBreaks #Whatnot",
+      "posted_at": "2026-11-08T19:28-06:00",
+      "fb_video_id": "1761367311821315"
+    },
+    {
+      "show_date": "2026-11-08",
+      "file": "reels/2026-11-08-hit-lawrence-blue.mp4",
+      "title": "Trevor Lawrence Chrome blue refractor /150, pulled live Sunday",
+      "caption": "TREVOR LAWRENCE 🔵 Chrome blue refractor, #'d 134/150 from Sunday's live show 🎄🏈\n2026 Topps Holiday Football, pulled live in the Jaguars spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#TrevorLawrence #Jaguars #ToppsHoliday #ToppsChrome #CardBreaks #Whatnot",
+      "posted_at": "2026-11-09T12:28-06:00",
+      "fb_video_id": "2412647169553564"
+    },
+    {
+      "show_date": "2026-11-08",
+      "file": "reels/2026-11-08-hit-faulk-blue.mp4",
+      "title": "Keldric Faulk Chrome blue sparkle RC /150, pulled live Sunday",
+      "caption": "KELDRIC FAULK ✨ Chrome blue sparkle rookie, #'d 129/150 from Sunday's live show 🎄🏈\n2026 Topps Holiday Football, pulled live in the Titans spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#KeldricFaulk #Titans #ToppsHoliday #RookieCard #SportsCards #Whatnot",
+      "posted_at": "2026-11-09T19:28-06:00",
+      "fb_video_id": "3804782556341350"
+    },
+    {
+      "show_date": "2026-11-08",
+      "file": "reels/2026-11-08-hit-mayfield-blue.mp4",
+      "title": "Baker Mayfield Heritage blue refractor /150, pulled live Sunday",
+      "caption": "BAKER MAYFIELD 🔵 Heritage blue refractor, numbered to 150 from Sunday's live show 🏴‍☠️🏈\n2026 Topps Heritage Football, pulled live in the NFC South spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#BakerMayfield #Buccaneers #ToppsHeritage #Refractor #CardBreaks #Whatnot",
+      "posted_at": "2026-11-10T19:29-06:00",
+      "fb_video_id": "999944082512976"
+    },
+    {
+      "show_date": "2026-11-08",
+      "file": "reels/2026-11-08-hit-kittle-he25.mp4",
+      "title": "George Kittle Holiday HE-25, pulled live Sunday",
+      "caption": "GEORGE KITTLE 🎄 Holiday HE-25 from Sunday's live show — can you find the elf? 🧝🏈\n2026 Topps Holiday Football, pulled live in the 49ers spot.\n\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#GeorgeKittle #49ers #ToppsHoliday #FootballCards #SportsCards #Whatnot",
+      "posted_at": "2026-11-11T12:29-06:00",
+      "fb_video_id": "2218793039070105"
+    },
+    {
+      "show_date": "2026-11-15",
+      "file": "reels/2026-11-15-hit-painter-ghost.mp4",
+      "title": "Andrew Painter Ghost parallel RC /50, pulled by Canon in a free pack",
+      "caption": "FREE PACK. KID PICKS IT. /50 ROOKIE. 🤯⚾\nCanon picked a pack from the Buyer's Givy on Sunday's live show and pulled the Andrew Painter Ghost parallel rookie, numbered 21/50! Congrats Canon & emeristic 🙌\n2026 Topps Update Series.\n\nFollow Outta Nowhere Cards so you catch the next one live 🔔\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#AndrewPainter #Phillies #ToppsUpdate #RookieCard #KidsCollectToo #Whatnot",
+      "posted_at": "2026-11-15T20:29-06:00",
+      "test": "music",
+      "fb_video_id": "1153771040568134"
+    },
+    {
+      "show_date": "2026-11-15",
+      "file": "reels/2026-11-15-hit-rumfield-blue.mp4",
+      "title": "TJ Rumfield Blue Rainbow foil RC /150, pulled live Sunday",
+      "caption": "TJ RUMFIELD 🔵 Blue Rainbow foil rookie, numbered 109/150 from Sunday's live show ⛰️⚾\n2026 Topps Update Series, pulled live in the Rockies spot.\n\nHit Follow 👊 more pulls like this coming outta nowhere\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#TJRumfield #Rockies #ToppsUpdate #RookieCard #CardBreaks #Whatnot",
+      "posted_at": "2026-11-16T20:29-06:00",
+      "fb_video_id": "1111303158567957"
+    },
+    {
+      "show_date": "2026-11-15",
+      "file": "reels/2026-11-15-hit-langford-relic.mp4",
+      "title": "Wyatt Langford player-worn relic, pulled live Sunday",
+      "caption": "WYATT LANGFORD 🧵 player-worn memorabilia relic from Sunday's live show ⚾🤠\n2026 Topps Update Series, pulled live in the Rangers spot.\n\nTap Follow 🔔 so the next break doesn't sneak up on you\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#WyattLangford #Rangers #ToppsUpdate #RelicCard #SportsCards #Whatnot",
+      "posted_at": "2026-11-17T20:29-06:00",
+      "fb_video_id": "1484851066945014"
+    },
+    {
+      "show_date": "2026-11-15",
+      "file": "reels/2026-11-15-hit-rodriguez-stat-stars.mp4",
+      "title": "Julio Rodriguez Stat Stars insert, pulled live Sunday",
+      "caption": "JULIO RODRÍGUEZ ⭐ Stat Stars insert from Sunday's live show 🔱⚾\n2026 Topps Update Series, pulled live in the Mariners spot.\n\nFollow Outta Nowhere Cards for more pulls like this 👊\nEvery hit from Sunday 👉 https://on-cards.com/hits/\nCatch the next break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#JulioRodriguez #Mariners #ToppsUpdate #BaseballCards #CardBreaks #Whatnot",
+      "posted_at": "2026-11-18T20:28:44-06:00",
+      "fb_video_id": "1166645319034856"
+    },
+    {
+      "show_date": "2026-11-21",
+      "file": "reels/2026-11-21-hit-love-instinct.mp4",
+      "title": "Jeremiyah Love Instinct refractor RC, pulled live Saturday",
+      "caption": "JEREMIYAH LOVE 🐾 Instinct refractor RC from Saturday's live show!\n2026 Topps Chrome Football, pulled live in the Cardinals spot of our pick-your-team break 🔥\n\nHit Follow 🔔 so the next break doesn't sneak up on you\nEvery hit from Saturday 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#JeremiyahLove #Cardinals #ToppsChrome #RookieCard #CardBreaks #Whatnot",
+      "music": "music/trap-hype.mp3",
+      "post_after": "2026-11-23T13:00-06:00",
+      "posted_at": "2026-11-23T13:43:20-06:00",
+      "fb_video_id": "1158023270263024"
+    },
+    {
+      "show_date": "2026-11-21",
+      "file": "reels/2026-11-21-hit-iosivas-gold.mp4",
+      "title": "Andrei Iosivas Gold Refractor /50, pulled live Saturday",
+      "caption": "GOLD! 🥇 Andrei Iosivas Gold Refractor numbered 24/50 from Saturday's live show 🐯\n2026 Topps Chrome Football, pulled in the Bengals spot.\n\nFollow Outta Nowhere Cards for more pulls like this 👊\nAll of Saturday's hits 👉 https://on-cards.com/hits/\nCatch us live on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Bengals #AndreiIosivas #GoldRefractor #ToppsChromeFootball #SportsCards #Whatnot",
+      "music": "music/blues-rock-12.mp3",
+      "post_after": "2026-11-24T10:00-06:00",
+      "posted_at": "2026-11-24T10:43:44-06:00",
+      "fb_video_id": "1515160913765584"
+    },
+    {
+      "show_date": "2026-11-21",
+      "file": "reels/2026-11-21-hit-tate-ball-of-duty.mp4",
+      "title": "Carnell Tate Ball of Duty RC, pulled live Saturday",
+      "caption": "Titans fans, this one's for y'all ⚔️ CARNELL TATE Ball of Duty rookie from Saturday's live show.\n2026 Topps Chrome Football, Titans spot.\n\nTap Follow so you catch the next rip live 🔔\nMore Saturday hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#CarnellTate #Titans #ToppsChrome #BallOfDuty #RookieCards #CardBreaks",
+      "music": "music/stomp-clap-rock.mp3",
+      "post_after": "2026-11-24T21:00-06:00",
+      "posted_at": "2026-11-24T21:43:52-06:00",
+      "fb_video_id": "2415816492496444"
+    },
+    {
+      "show_date": "2026-11-21",
+      "file": "reels/2026-11-21-hit-mccaffrey-serenity.mp4",
+      "title": "Christian McCaffrey Serenity insert, pulled live Saturday",
+      "caption": "CMC in the Serenity insert 😮‍💨 Christian McCaffrey out of Saturday's 2026 Topps Chrome Football break, 49ers spot.\n\nNot following yet? Hit Follow and ride with us 👊\nSee every Saturday pull 👉 https://on-cards.com/hits/\nNext break 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#49ers #ChristianMcCaffrey #ToppsChrome #FootballCards #SportsCards #Whatnot",
+      "music": "music/action-sport-rock.mp3",
+      "post_after": "2026-11-25T09:00-06:00",
+      "posted_at": "2026-11-25T09:43:20-06:00",
+      "fb_video_id": "1687349626383264"
+    },
+    {
+      "show_date": "2026-11-21",
+      "file": "reels/2026-11-21-hit-cameron-aqua.mp4",
+      "title": "Josh Cameron Aqua Refractor RC /199, pulled live Saturday",
+      "caption": "Teal on teal 🌊 Josh Cameron Aqua Refractor rookie, numbered 163/199, from Saturday's live show.\n2026 Topps Chrome Football, Jaguars spot 🐆\n\nFollow the Page so the next one doesn't slip past you 🔔\nSaturday's full hit list 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Jaguars #JoshCameron #AquaRefractor #RookieCard #ToppsChromeFootball #CardBreaks",
+      "music": "music/trap-action.mp3",
+      "post_after": "2026-11-25T15:00-06:00",
+      "posted_at": "2026-11-25T15:43:33-06:00",
+      "fb_video_id": "1132447189638465"
+    },
+    {
+      "show_date": "2026-11-21",
+      "file": "reels/2026-11-21-hit-nacua-all-chrome.mp4",
+      "title": "Puka Nacua All Chrome Team, pulled live Saturday",
+      "caption": "PUKA 🐏 Nacua on the All Chrome Team insert, straight out of Saturday's live show.\n2026 Topps Chrome Football, Rams spot.\n\nHit Follow for more Chrome coming off the table 👊\nAll Saturday hits 👉 https://on-cards.com/hits/\nJump in a break 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Rams #PukaNacua #AllChromeTeam #ToppsChrome #SportsCards #Whatnot",
+      "music": "music/blues-rock-09.mp3",
+      "post_after": "2026-11-26T09:00-06:00",
+      "posted_at": "2026-11-26T09:43:19-06:00",
+      "fb_video_id": "1125828133397122"
+    },
+    {
+      "show_date": "2026-11-21",
+      "file": "reels/2026-11-21-hit-branch-destiny.mp4",
+      "title": "Zachariah Branch Destiny RC, pulled live Saturday",
+      "caption": "Destiny calling ✨ ZACHARIAH BRANCH Destiny rookie from Saturday's live show.\n2026 Topps Chrome Football, pulled in the Falcons spot.\n\nFollow Outta Nowhere Cards so you don't miss the next one 🔔\nSaturday's hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Falcons #ZachariahBranch #Destiny #RookieCards #ToppsChromeFootball #CardBreaks",
+      "music": "music/stomp-percussion.mp3",
+      "post_after": "2026-11-26T14:00-06:00",
+      "posted_at": "2026-11-26T14:43:46-06:00",
+      "fb_video_id": "2409719686233835"
+    },
+    {
+      "show_date": "2026-11-21",
+      "file": "reels/2026-11-21-hit-dart-serenity.mp4",
+      "title": "Jaxson Dart Serenity insert, pulled live Saturday",
+      "caption": "Giants spot came through 🗽 Jaxson Dart Serenity insert from Saturday's 2026 Topps Chrome Football break.\n\nGo ahead and hit Follow, the next break comes outta nowhere 😉\nEvery Saturday hit 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Giants #JaxsonDart #ToppsChrome #Serenity #FootballCards #Whatnot",
+      "music": "music/trap-hype.mp3",
+      "post_after": "2026-11-27T14:00-06:00",
+      "posted_at": "2026-11-27T14:43-06:00",
+      "fb_video_id": "1874153703766855"
+    },
+    {
+      "show_date": "2026-11-21",
+      "file": "reels/2026-11-21-hit-walker-ball-of-duty.mp4",
+      "title": "Kenneth Walker III Ball of Duty, pulled live Saturday",
+      "caption": "Chiefs Kingdom 👑 Kenneth Walker III Ball of Duty insert, pulled live in Saturday's 2026 Topps Chrome Football break.\n\nFollow for more pulls straight off the table 👊\nSee the whole Saturday haul 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Chiefs #KennethWalker #BallOfDuty #ToppsChromeFootball #SportsCards #CardBreaks",
+      "music": "music/stomp-clap-rock.mp3",
+      "post_after": "2026-11-27T19:00-06:00",
+      "posted_at": "2026-11-27T19:43:39-06:00",
+      "fb_video_id": "1487973133339140"
+    },
+    {
+      "show_date": "2026-11-21",
+      "file": "reels/2026-11-21-hit-brazzell-destiny.mp4",
+      "title": "Chris Brazzell II Destiny RC, pulled live Saturday",
+      "caption": "Keep Pounding 🐾 Chris Brazzell II Destiny rookie from Saturday's live show, Panthers spot.\n2026 Topps Chrome Football.\n\nTap Follow 🔔 and catch the next rip live\nSaturday hit list 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Panthers #ChrisBrazzell #Destiny #ToppsChrome #RookieCard #Whatnot",
+      "music": "music/blues-rock-12.mp3",
+      "post_after": "2026-11-28T09:00-06:00",
+      "posted_at": "2026-11-28T09:44-06:00",
+      "fb_video_id": "1112603654922282"
+    },
+    {
+      "show_date": "2026-11-21",
+      "file": "reels/2026-11-21-hit-jacobs-activators.mp4",
+      "title": "Josh Jacobs Activators insert, pulled live Saturday",
+      "caption": "Packers spot activated 🧀 Josh Jacobs Activators insert from Saturday's 2026 Topps Chrome Football break.\n\nFollow Outta Nowhere Cards for more hits like this one 👊\nAll Saturday hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Packers #JoshJacobs #Activators #ToppsChromeFootball #FootballCards #CardBreaks",
+      "music": "music/action-sport-rock.mp3",
+      "post_after": "2026-11-28T15:00-06:00",
+      "posted_at": "2026-11-28T15:43:52-06:00",
+      "fb_video_id": "29720471684310086"
+    },
+    {
+      "show_date": "2026-11-21",
+      "file": "reels/2026-11-21-hit-thomas-instinct.mp4",
+      "title": "Brian Thomas Jr. Instinct insert, pulled live Saturday",
+      "caption": "BTJ 🐆 Brian Thomas Jr. Instinct insert out of Saturday's live show, Jaguars spot.\n2026 Topps Chrome Football.\n\nLast Chrome reel from Saturday! Hit Follow so you're there for the next break 🔔\nEvery Saturday hit 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Jaguars #BrianThomasJr #Instinct #ToppsChrome #SportsCards #Whatnot",
+      "music": "music/trap-action.mp3",
+      "post_after": "2026-11-29T11:00-06:00",
+      "posted_at": "2026-11-29T11:44-06:00",
+      "fb_video_id": "3086554158362033"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-griffin-blue-wave.mp4",
+      "title": "Konnor Griffin Chrome Blue Wave /150, pulled live Sunday",
+      "caption": "KONNOR GRIFFIN 🏴‍☠️ Chrome Blue Wave numbered to 150, from Sunday's live show!\n2026 Topps Pro Debut, Altoona Curve, Pirates spot.\n\nHit Follow 🔔 so you catch the next prospect rip live\nAll of Sunday's hits 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Pirates #KonnorGriffin #ToppsProDebut #BlueWave #ProspectCards #CardBreaks",
+      "music": "music/trap-hype.mp3",
+      "post_after": "2026-11-29T15:20-06:00",
+      "posted_at": "2026-11-29T15:44-06:00",
+      "fb_video_id": "1181161590942617"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-de-vries-blue-auto.mp4",
+      "title": "Leo De Vries Blue Refractor auto /150, pulled live Sunday",
+      "caption": "INK! ✍️ Leo De Vries Chrome Blue Refractor autograph, numbered 068/150, from Sunday's live show.\n2026 Topps Pro Debut, Midland RockHounds, A's spot.\n\nFollow Outta Nowhere Cards for more autos like this 👊\nEvery Sunday pull 👉 https://on-cards.com/hits/\nCatch us live on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Athletics #LeoDeVries #ToppsProDebut #AutographCards #BlueRefractor #Whatnot",
+      "music": "music/stomp-clap-rock.mp3",
+      "post_after": "2026-11-30T10:10-06:00",
+      "posted_at": "2026-11-30T12:44-06:00",
+      "fb_video_id": "1645553387349235"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-reimer-aqua-auto.mp4",
+      "title": "Jacob Reimer Aqua auto /75, pulled live Sunday",
+      "caption": "Mets fans 🍎 Jacob Reimer Aqua autograph numbered 23/75, straight out of Sunday's live show.\n2026 Topps Pro Debut, Binghamton Rumble Ponies.\n\nNot following yet? Tap Follow and ride with us 🔔\nSunday's full hit list 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Mets #JacobReimer #ToppsProDebut #AquaAuto #ProspectCards #SportsCards",
+      "music": "music/action-sport-rock.mp3",
+      "post_after": "2026-11-30T15:35-06:00",
+      "posted_at": "2026-11-30T15:54-06:00",
+      "fb_video_id": "1868499067487961"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-culpepper-blue-wave.mp4",
+      "title": "Kaelen Culpepper Chrome Blue Wave /150, pulled live Sunday",
+      "caption": "Blue Wave 🌊 Kaelen Culpepper numbered 081/150 from Sunday's 2026 Topps Pro Debut break.\nWichita Wind Surge, Twins spot.\n\nFollow the Page so the next one doesn't slip past you 👊\nMore Sunday hits 👉 https://on-cards.com/hits/\nJump in a break 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Twins #KaelenCulpepper #ToppsChrome #ProDebut #BlueWave #CardBreaks",
+      "music": "music/blues-rock-12.mp3",
+      "post_after": "2026-12-01T12:05-06:00",
+      "posted_at": "2026-12-01T12:44-06:00",
+      "fb_video_id": "40342891255354919"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-shields-auto.mp4",
+      "title": "David Shields foil auto /15, pulled live Sunday",
+      "caption": "Only 15 of these exist 😮‍💨 David Shields foil autograph, numbered 05/15, from Sunday's live show.\n2026 Topps Pro Debut, Columbia Fireflies, Royals spot.\n\nGo ahead and hit Follow, the next break comes outta nowhere 😉\nSee every Sunday pull 👉 https://on-cards.com/hits/\nNext break 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Royals #DavidShields #ToppsProDebut #NumberedAuto #ProspectCards #Whatnot",
+      "music": "music/trap-action.mp3",
+      "post_after": "2026-12-01T20:15-06:00",
+      "posted_at": "2026-12-01T20:43-06:00",
+      "fb_video_id": "2960489781016350"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-russell-purple-auto.mp4",
+      "title": "AJ Russell Purple auto /299, pulled live Sunday",
+      "caption": "Purple ink 💜 AJ Russell autograph numbered 074/299 out of Sunday's 2026 Topps Pro Debut break.\nACL Rangers, Rangers spot. The ex-Tennessee arm touches 98 🔥\n\nTap Follow 🔔 and catch the next rip live\nSunday hit list 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Rangers #AJRussell #ToppsProDebut #PurpleAuto #Vols #CardBreaks",
+      "music": "music/stomp-percussion.mp3",
+      "post_after": "2026-12-02T09:40-06:00",
+      "posted_at": "2026-12-02T09:43-06:00",
+      "fb_video_id": "2245156236432668"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-southisene-auto.mp4",
+      "title": "Tate Southisene foil auto /175, pulled live Sunday",
+      "caption": "Braves Country 🪓 Tate Southisene foil autograph, numbered 085/175, from Sunday's live show.\n2026 Topps Pro Debut, Augusta GreenJackets.\n\nFollow for more pulls straight off the table 👊\nEvery Sunday hit 👉 https://on-cards.com/hits/\nCatch the next one on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Braves #TateSouthisene #ToppsProDebut #AutographCards #ProspectCards #SportsCards",
+      "music": "music/blues-rock-09.mp3",
+      "post_after": "2026-12-02T14:25-06:00",
+      "posted_at": "2026-12-02T14:43:59-06:00",
+      "fb_video_id": "29860931826853155"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-suarez-auto.mp4",
+      "title": "Santiago Suarez autograph, pulled live Sunday",
+      "caption": "Rays spot got ink ✍️ Santiago Suarez autograph from Sunday's 2026 Topps Pro Debut break.\nDurham Bulls on the front 🐂\n\nHit Follow so the next auto doesn't sneak up on you 🔔\nAll Sunday hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Rays #SantiagoSuarez #ToppsProDebut #Autograph #DurhamBulls #CardBreaks",
+      "music": "music/trap-hype.mp3",
+      "post_after": "2026-12-03T11:30-06:00",
+      "posted_at": "2026-12-03T11:43:55-06:00",
+      "fb_video_id": "2562156304253138"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-caldwell-auto.mp4",
+      "title": "Slade Caldwell autograph, pulled live Sunday",
+      "caption": "D-backs spot got ink ✍️ Slade Caldwell autograph out of Sunday's live show.\n2026 Topps Pro Debut, Hillsboro Hops.\n\nFollow Outta Nowhere Cards so you don't miss the next one 🔔\nSunday's hits 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Dbacks #SladeCaldwell #ToppsProDebut #Autograph #ProspectCards #Whatnot",
+      "music": "music/action-sport-rock.mp3",
+      "post_after": "2026-12-03T19:50-06:00",
+      "posted_at": "2026-12-03T20:42:52-06:00",
+      "fb_video_id": "1444971167721068"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-neville-blue-wave.mp4",
+      "title": "Mason Neville Chrome Blue Wave /150, pulled live Sunday",
+      "caption": "Mason Neville in Blue Wave 🌊 numbered 138/150, from Sunday's live show.\n2026 Topps Pro Debut, Daytona Tortugas, Reds spot.\n\nTap Follow, more Chrome coming off the table 👊\nSunday's full haul 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Reds #MasonNeville #ToppsChrome #ProDebut #BlueWave #SportsCards",
+      "music": "music/stomp-clap-rock.mp3",
+      "post_after": "2026-12-04T10:45-06:00",
+      "posted_at": "2026-12-04T11:43-06:00",
+      "fb_video_id": "1476692300573317"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-taylor-blue-wave.mp4",
+      "title": "Devin Taylor Chrome Blue Wave /150, pulled live Sunday",
+      "caption": "Devin Taylor Blue Wave numbered 34/150 💙 out of Sunday's 2026 Topps Pro Debut break.\nStockton Ports, A's spot.\n\nFollow the Page 🔔 so the next break doesn't sneak up on you\nEvery Sunday pull 👉 https://on-cards.com/hits/\nJump in a break 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Athletics #DevinTaylor #ToppsChrome #ProDebut #BlueWave #CardBreaks",
+      "music": "music/blues-rock-12.mp3",
+      "post_after": "2026-12-04T15:55-06:00",
+      "posted_at": "2026-12-04T16:43:39-06:00",
+      "fb_video_id": "1814893436415252"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-jump-refractor.mp4",
+      "title": "Gage Jump Chrome Refractor /199, pulled live Sunday",
+      "caption": "Shine on ✨ Gage Jump Chrome Refractor numbered 134/199 from Sunday's live show.\n2026 Topps Pro Debut, Midland RockHounds, A's spot.\n\nHit Follow for more prospect pulls 👊\nMore Sunday hits 👉 https://on-cards.com/hits/\nCatch us live 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Athletics #GageJump #ToppsChrome #Refractor #ProspectCards #Whatnot",
+      "music": "music/trap-action.mp3",
+      "post_after": "2026-12-05T12:20-06:00",
+      "posted_at": "2026-12-05T12:43:09-06:00",
+      "fb_video_id": "4476364405962274"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-pitre-refractor.mp4",
+      "title": "Émilien Pitre Chrome Refractor /199, pulled live Sunday",
+      "caption": "Émilien Pitre Chrome Refractor, numbered 098/199 🔥 from Sunday's 2026 Topps Pro Debut break.\nBowling Green Hot Rods, Rays spot.\n\nNot following yet? Hit Follow, shows drop outta nowhere 😉\nSunday hit list 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Rays #EmilienPitre #ToppsChrome #Refractor #ProDebut #SportsCards",
+      "music": "music/stomp-percussion.mp3",
+      "post_after": "2026-12-05T19:35-06:00",
+      "posted_at": "2026-12-05T19:43:06-06:00",
+      "fb_video_id": "1117740537921947"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-belyeu-foil.mp4",
+      "title": "Max Belyeu foil /175, pulled live Sunday",
+      "caption": "Hook 'em 🤘 Ex-Longhorn Max Belyeu foil parallel numbered 165/175, from Sunday's live show.\n2026 Topps Pro Debut, Spokane Indians, Rockies spot.\n\nFollow Outta Nowhere Cards for more like this 🔔\nAll of Sunday's hits 👉 https://on-cards.com/hits/\nNext break 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Rockies #MaxBelyeu #ToppsProDebut #Numbered #ProspectCards #CardBreaks",
+      "music": "music/blues-rock-09.mp3",
+      "post_after": "2026-12-06T09:55-06:00",
+      "posted_at": "2026-12-06T10:43:07-06:00",
+      "fb_video_id": "2151268862446871"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-neville-refractor.mp4",
+      "title": "Mason Neville Chrome Refractor /199, pulled live Sunday",
+      "caption": "Two Mason Nevilles in one show 👀 This one's the Chrome Refractor, numbered 102/199, from Sunday's 2026 Topps Pro Debut break.\nReds spot.\n\nTap Follow so you're there for the next one 🔔\nEvery Sunday hit 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Reds #MasonNeville #Refractor #ToppsChrome #ProDebut #Whatnot",
+      "music": "music/trap-hype.mp3",
+      "post_after": "2026-12-06T14:40-06:00",
+      "posted_at": "2026-12-06T14:42-06:00",
+      "fb_video_id": "1172858015300092"
+    },
+    {
+      "show_date": "2026-11-22",
+      "file": "reels/2026-11-22-hit-severino-foil.mp4",
+      "title": "Jhonny Severino foil parallel, pulled live Sunday",
+      "caption": "Last one from Sunday 🏴‍☠️ Jhonny Severino foil parallel, out of our 2026 Topps Pro Debut break.\nBradenton Marauders, Pirates spot.\n\nFollow the Page so the next break doesn't slip by 👊\nSunday's whole haul 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Pirates #JhonnySeverino #ToppsProDebut #ProspectCards #SportsCards #CardBreaks",
+      "music": "music/stomp-clap-rock.mp3",
+      "post_after": "2026-12-07T11:15-06:00",
+      "posted_at": "2026-12-07T11:43:18-06:00",
+      "fb_video_id": "1542125661070618"
+    },
+    {
+      "show_date": "2026-11-26",
+      "file": "reels/2026-11-26-hit-darnold-refractor.mp4",
+      "title": "Sam Darnold 2018 Chrome Football SSP case hit, pulled live Thursday",
+      "caption": "CASE HIT 🚨 Sam Darnold 2018 Chrome Football throwback SSP from Thursday's 2026 Topps Chrome Football break. Only 5 players on this insert, about 1 in every 15 hobby cases.\nJets spot.\n\nHit Follow 🔔 so you're live for the next one\nThursday's hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#SamDarnold #ToppsChrome #CaseHit #SSP #SportsCards #CardBreaks",
+      "music": "music/trap-action.mp3",
+      "post_after": "2026-12-07T15:20-06:00",
+      "posted_at": "2026-12-07T15:43:00-06:00",
+      "fb_video_id": "1863668998097804"
+    },
+    {
+      "show_date": "2026-11-26",
+      "file": "reels/2026-11-26-hit-muhammad-orange-auto.mp4",
+      "title": "Malik Muhammad Orange Wave auto /25, pulled live Thursday",
+      "caption": "Thanksgiving came with an autograph 🦃✍️ Malik Muhammad Orange Wave refractor auto, numbered 18/25, from Thursday's 2026 Topps Chrome Football break.\nBears spot.\n\nHit Follow 🔔 so the next break doesn't sneak up on you\nThursday's hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Bears #MalikMuhammad #ToppsChrome #RookieAuto #SportsCards #CardBreaks",
+      "music": "music/blues-rock-09.mp3",
+      "post_after": "2026-12-08T10:30-06:00",
+      "posted_at": "2026-12-08T10:42-06:00",
+      "fb_video_id": "1543216144303231"
+    },
+    {
+      "show_date": "2026-11-26",
+      "file": "reels/2026-11-26-hit-mendoza-instinct.mp4",
+      "title": "Fernando Mendoza Instinct RC, pulled live Thursday",
+      "caption": "Raider Nation, this one's for you 🏴‍☠️ Fernando Mendoza Instinct insert rookie, out of Thursday's 2026 Topps Chrome Football break.\nRaiders spot.\n\nFollow Outta Nowhere Cards for more pulls like this 👊\nAll of Thursday's hits 👉 https://on-cards.com/hits/\nNext break 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Raiders #FernandoMendoza #ToppsChrome #RookieCards #CardBreaks #SportsCards",
+      "music": "music/trap-hype.mp3",
+      "post_after": "2026-12-08T20:00-06:00",
+      "posted_at": "2026-12-08T20:42:58-06:00",
+      "fb_video_id": "2041331407271076"
+    },
+    {
+      "show_date": "2026-11-26",
+      "file": "reels/2026-11-26-hit-allen-refractor.mp4",
+      "title": "CJ Allen refractor /10, pulled live Thursday",
+      "caption": "Only 10 of these exist 👀 CJ Allen rookie refractor numbered 04/10, pulled in Thursday's 2026 Topps Chrome Football break.\nColts spot.\n\nNot following yet? Tap Follow, shows drop outta nowhere 😉\nThursday's full haul 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#Colts #CJAllen #ToppsChrome #NumberedCards #SportsCards #CardBreaks",
+      "music": "music/action-sport-rock.mp3",
+      "post_after": "2026-12-09T13:10-06:00",
+      "posted_at": "2026-12-09T13:43-06:00",
+      "fb_video_id": "29396042290038701"
+    },
+    {
+      "show_date": "2026-11-26",
+      "file": "reels/2026-11-26-hit-bell-green-wave.mp4",
+      "title": "Skyler Bell Green Wave RC, pulled live Thursday",
+      "caption": "Bills Mafia, look at that shine 💚 Skyler Bell Green Wave refractor rookie from Thursday's 2026 Topps Chrome Football break.\nBills spot.\n\nFollow the Page so you catch the next one live 🔔\nEvery Thursday hit 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#BillsMafia #SkylerBell #ToppsChrome #RookieCards #CardBreaks #SportsCards",
+      "music": "music/stomp-percussion.mp3",
+      "post_after": "2026-12-09T19:45-06:00",
+      "posted_at": "2026-12-09T20:42-06:00",
+      "fb_video_id": "1482903937151828"
+    },
+    {
+      "show_date": "2026-11-28",
+      "file": "reels/2026-11-28-hit-bigsby-lightboard.mp4",
+      "title": "Tank Bigsby Lightboard Logo SP, pulled live Saturday",
+      "caption": "LIGHTBOARD 🚨💡 Tank Bigsby Lightboard Logo variation, out of Saturday's 2026 Topps Chrome Football blasters. Look at that lit-up Eagles logo behind him. Topps' pack odds work out to about 1 of these per 4 CASES of value boxes, and you won't find them in hobby boxes at all.\nEagles spot.\n\nHit Follow 🔔 so you're live when the next one drops\nSaturday's hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/user/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#FlyEaglesFly #TankBigsby #ToppsChrome #Lightboard #ShortPrint #SportsCards",
+      "music": "music/trap-action.mp3",
+      "post_after": "2026-11-28T19:40-06:00",
+      "posted_at": "2026-11-28T19:44:01-06:00",
+      "fb_video_id": "3018672881800238"
+    },
+    {
+      "show_date": "2026-11-28",
+      "file": "reels/2026-11-28-hit-mendoza-instinct.mp4",
+      "title": "Fernando Mendoza Instinct RC, pulled live Saturday",
+      "caption": "Mendoza again 🏴‍☠️ Second Fernando Mendoza Instinct rookie insert this week, this one from Saturday's 2026 Topps Chrome Football break.\nRaiders spot.\n\nTap Follow, shows drop outta nowhere 😉\nAll of Saturday's hits 👉 https://on-cards.com/hits/\nNext break 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#RaiderNation #FernandoMendoza #ToppsChrome #RookieCards #CardBreaks #Whatnot",
+      "music": "music/blues-rock-12.mp3",
+      "post_after": "2026-12-10T11:05-06:00",
+      "posted_at": "2026-12-10T11:42-06:00",
+      "fb_video_id": "1496544812415366"
+    },
+    {
+      "show_date": "2026-11-28",
+      "file": "reels/2026-11-28-hit-williams-green-leather.mp4",
+      "title": "Jameson Williams Green Leather /99, pulled live Saturday",
+      "caption": "One Pride 🦁💚 Jameson Williams Football Leather Green parallel numbered 85/99, from Saturday's 2026 Topps Chrome Football break. Value-box exclusive.\nLions spot.\n\nFollow Outta Nowhere Cards for more pulls like this 👊\nSaturday's full haul 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#OnePride #JamesonWilliams #ToppsChrome #Numbered #SportsCards #CardBreaks",
+      "music": "music/stomp-clap-rock.mp3",
+      "post_after": "2026-12-10T16:30-06:00",
+      "posted_at": "2026-12-10T16:43:07-06:00",
+      "fb_video_id": "2434039204067063"
+    },
+    {
+      "show_date": "2026-11-28",
+      "file": "reels/2026-11-28-hit-porter-blue-wave.mp4",
+      "title": "Joey Porter Jr. Blue Ray Wave /150, pulled live Saturday",
+      "caption": "Tilt it and watch it move 🌊 Joey Porter Jr. Blue Ray Wave refractor numbered 053/150, from Saturday's 2026 Topps Chrome Football break.\nSteelers spot.\n\nHit Follow 🔔 so the next break doesn't sneak up on you\nEvery Saturday hit 👉 https://on-cards.com/hits/\nNext break on Whatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#HereWeGo #JoeyPorterJr #ToppsChrome #Refractor #Numbered #CardBreaks",
+      "music": "music/trap-hype.mp3",
+      "post_after": "2026-12-11T10:20-06:00",
+      "posted_at": "2026-12-11T10:43:11-06:00",
+      "fb_video_id": "3372963422897765"
+    },
+    {
+      "show_date": "2026-11-28",
+      "file": "reels/2026-11-28-hit-johnson-blue-leather.mp4",
+      "title": "Juwan Johnson Blue Leather /150, pulled live Saturday",
+      "caption": "Who Dat 🔵⚜️ Juwan Johnson Football Leather Blue parallel numbered 093/150, from Saturday's 2026 Topps Chrome Football break.\nSaints spot.\n\nFollow the Page so you catch the next one live 🔔\nSaturday's hits 👉 https://on-cards.com/hits/\nWhatnot 👉 https://www.whatnot.com/invite/outta_nowhere_cards\n\nAny card. Any sport. Anytime.\n#WhoDat #JuwanJohnson #ToppsChrome #Numbered #SportsCards #CardBreaks",
+      "music": "music/action-sport-rock.mp3",
+      "post_after": "2026-12-11T18:50-06:00",
+      "posted_at": null
+    }
+  ]
 }
