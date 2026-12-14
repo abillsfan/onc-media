@@ -623,7 +623,7 @@ def release_page(rel):
       </div>
     </section>"""
     return page("/release-calendar/", "Sports Card Release Calendar: Upcoming Release Dates",
-                f"Upcoming sports card release dates, week by week: new Topps, Bowman and Panini releases for baseball, football, basketball, soccer and non-sports. Updated weekly, last checked {checked}.",
+                f"Upcoming sports card release dates for Topps, Bowman and Panini: baseball, football, basketball and more. Updated weekly, last checked {short_nice(rel['checked'])}.",
                 [("Home", "/"), ("Release calendar", "/release-calendar/")], body,
                 extra_head=f'\n  <script type="application/ld+json">{json.dumps(faq_ld)}</script>')
 
@@ -840,9 +840,10 @@ def blog_index_page(posts):
         <div class="post-list">
 {cards}
         </div>
+{cta()}
       </div>
     </section>"""
-    return page("/blog/", "Sports Card Blog: Releases, Rookies & Big Pulls | Outta Nowhere Cards",
+    return page("/blog/", "Sports Card Blog: Releases, Rookies & Big Pulls | ONC",
                 "Short sports card reads from Outta Nowhere Cards: new releases, hot rookies, big pulls from live breaks and what's moving in the hobby.",
                 [("Home", "/"), ("Blog", "/blog/")], body)
 
