@@ -12,7 +12,7 @@ SPEC.json:
   "product": "2026 TOPPS ALLEN & GINTER",
   "outro": ["PULLED LIVE ON WHATNOT", "@outta_nowhere_cards", "NEXT BREAK: SUN 10/25 · 6 AM CT"],
   "audio_gain": 1.0,                  # optional: 0-1 volume (e.g. 0.35 for quiet background music)
-  "audio_file": "music/trap-hype.mp3", # optional: royalty-free track (Pixabay, see music/README.md); beat drop auto-lined up with the card
+  "audio_file": "music/blues-rock-09.mp3", # optional: royalty-free track (Pixabay, see music/README.md); beat drop auto-lined up with the card
   "audio_start": 22.0,                # optional: seconds into the track to start (default: auto-detect the drop)
   "audio": "trap",                    # ballgame (crowd + bat crack, no music) | none (silent) | rap (default) | taps | lofi | ballpark | fightsong | chant | stomp | trap | drive | synthwave
   "opener": ["TODAY'S", "HITS"],

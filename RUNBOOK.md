@@ -132,7 +132,8 @@ Do not mention shipping, packaging, mailers or "measured and weighed" in reels, 
    Hit reels get spread over the week, so never say "today": set `"opener": ["SUNDAY'S", "LIVE SHOW", "HITS"]` and
    `"pulled": ["PULLED LIVE", "SUNDAY ON WHATNOT"]` (use the show's weekday), and captions say "from Sunday's live show". Carl approves before posting.
    **Music (Carl, Nov 23 2026): hit reels now get hype music** — royalty-free tracks in `music/` (see music/README.md), set with
-   `"audio_file"`; give each card a different track than the reel before it. Never commercial songs; never Pixabay tracks marked
+   `"audio_file"`; give each card a different track than the reel before it. Use only the tracks listed in music/README.md (Carl dropped Trap Hype, Trap Action
+   and Stomp Percussion on Dec 15 2026). Never commercial songs; never Pixabay tracks marked
    Content ID Registered. (This replaces the silent default and the one-reel music test.)
    **Random times (Carl, Nov 23 2026):** spread a show's hit reels over the week at random times (9 AM–9 PM CT, not 5–7 PM,
    at most 2 a day, 3+ hours apart): give each queue item a `"post_after"` time; the drip posts it at its first run after that.
