@@ -145,6 +145,13 @@ Do not mention shipping, packaging, mailers or "measured and weighed" in reels, 
 3. Run `python3 -I tools/site_pages.py /home/claude/onc-website`, then commit and push onc-website. This updates /hits/, the homepage
    "Latest hits" strip, the product page and the sitemap; the IndexNow GitHub action pings Bing after Hostinger deploys.
 
+## TikTok (Carl, Dec 15 2026: hit reels go on TikTok as well as Facebook)
+Account @outta_nowhere_cards. No API: upload and schedule in TikTok Studio (tiktok.com/tiktokstudio/upload) with Claude in Chrome on
+Carl's laptop, where he is signed in to TikTok. If two browsers are connected, use the one on the laptop ("onThisComputer").
+- Make a TikTok copy of each reel under 3.8 MB (about 2150k video) with the t=7s card frame overlaid for the first 0.05 s, so the cover shows the card.
+- Schedule each at about its Facebook time (:40 past the hour), turn on Disclose post content > Your brand, and run the music and content checks first.
+- Caption: one short line with the card, "from <day>'s live show", the team spot, "Catch the next break on Whatnot: outta_nowhere_cards", 5 hashtags, no links.
+
 ## Hit reel drip ("ONC Hit Reel Drip" scheduled task, hourly at :41 from 9 AM to 9 PM CT since Nov 23 2026; was 8:27 PM daily)
 After Carl approves a show's hit reels, add them to `reels/hit_queue.json` (file, title, caption, posted_at null).
 Each run: `git pull`; skip (and mark `"skipped": "duplicate"`) any item whose file or caption was already posted; post at most
