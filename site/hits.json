@@ -88,7 +88,7 @@
     "slug": "mclean-insert",
     "player": "Nolan McLean",
     "team": "Mets",
-    "card": "Rookie insert · RC",
+    "card": "Chromatic Cornerstones insert · RC",
     "photo": "hits/2026-12-13/mclean-insert.jpg",
     "card_rect": [
      296,
@@ -102,7 +102,7 @@
  {
   "date": "2026-12-12",
   "break": "Saturday Morning Break",
-  "format": "Team breaks",
+  "format": "Pick-your-team break",
   "product": "2026 Topps Chrome Update Series Baseball",
   "product_url": "/2026-topps-chrome-update-series-baseball/",
   "hits": [
