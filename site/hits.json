@@ -1,5 +1,140 @@
 [
  {
+  "date": "2026-12-13",
+  "break": "Sunday Morning Break",
+  "format": "Pick-your-team break",
+  "product": "2026 Topps Chrome Update Series Baseball",
+  "product_url": "/2026-topps-chrome-update-series-baseball/",
+  "hits": [
+   {
+    "slug": "griffin-xfractor",
+    "player": "Konnor Griffin",
+    "team": "Pirates",
+    "card": "X-Fractor · RC",
+    "photo": "hits/2026-12-13/griffin-xfractor.jpg",
+    "card_rect": [
+     260,
+     332,
+     1276,
+     1602
+    ]
+   },
+   {
+    "slug": "quero-lightboard",
+    "player": "Jeferson Quero",
+    "team": "Brewers",
+    "card": "Lightboard Logo variation · RC",
+    "photo": "hits/2026-12-13/quero-lightboard.jpg",
+    "card_rect": [
+     272,
+     355,
+     1264,
+     1595
+    ]
+   },
+   {
+    "slug": "basallo-blue-xfractor",
+    "player": "Samuel Basallo",
+    "team": "Orioles",
+    "card": "Blue X-Fractor · RC · #'d 052/150",
+    "photo": "hits/2026-12-13/basallo-blue-xfractor.jpg",
+    "card_rect": [
+     160,
+     170,
+     1500,
+     1845
+    ]
+   },
+   {
+    "slug": "murakami-refractor",
+    "player": "Munetaka Murakami",
+    "team": "White Sox",
+    "card": "Refractor · RC",
+    "photo": "hits/2026-12-13/murakami-refractor.jpg",
+    "card_rect": [
+     326,
+     413,
+     1294,
+     1623
+    ]
+   },
+   {
+    "slug": "caminero-longoria-green",
+    "player": "Junior Caminero & Evan Longoria",
+    "team": "Rays",
+    "card": "Past to Present Green Refractor · #'d 30/99",
+    "photo": "hits/2026-12-13/caminero-longoria-green.jpg",
+    "card_rect": [
+     409,
+     428,
+     1385,
+     1648
+    ]
+   },
+   {
+    "slug": "crow-armstrong-diamond-impact",
+    "player": "Pete Crow-Armstrong",
+    "team": "Cubs",
+    "card": "Diamond Impact insert",
+    "photo": "hits/2026-12-13/crow-armstrong-diamond-impact.jpg",
+    "card_rect": [
+     303,
+     422,
+     1239,
+     1592
+    ]
+   },
+   {
+    "slug": "mclean-insert",
+    "player": "Nolan McLean",
+    "team": "Mets",
+    "card": "Rookie insert · RC",
+    "photo": "hits/2026-12-13/mclean-insert.jpg",
+    "card_rect": [
+     296,
+     358,
+     1328,
+     1648
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "break": "Saturday Morning Break",
+  "format": "Team breaks",
+  "product": "2026 Topps Chrome Update Series Baseball",
+  "product_url": "/2026-topps-chrome-update-series-baseball/",
+  "hits": [
+   {
+    "slug": "ohtani-xfractor",
+    "player": "Shohei Ohtani",
+    "team": "Dodgers",
+    "card": "All-Star Game X-Fractor",
+    "photo": "hits/2026-12-12/ohtani-xfractor.jpg",
+    "card_rect": [
+     196,
+     378,
+     884,
+     1238
+    ]
+   },
+   {
+    "slug": "gray-yellow-auto",
+    "player": "Peyton Gray",
+    "team": "Rangers",
+    "card": "Yellow Refractor auto · RC · #'d 115/275",
+    "photo": "hits/2026-12-12/gray-yellow-auto.jpg",
+    "card_rect": [
+     728,
+     784,
+     1176,
+     1344
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-11-28",
   "break": "Saturday Morning Break",
   "format": "Team breaks",

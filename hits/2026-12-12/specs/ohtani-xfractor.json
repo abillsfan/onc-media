@@ -1,0 +1,28 @@
+{
+ "photo": "hits/2026-12-12/ohtani-xfractor.jpg",
+ "card_rect": [
+  196,
+  378,
+  884,
+  1238
+ ],
+ "name": "SHOHEI OHTANI",
+ "detail": "ALL-STAR GAME X-FRACTOR",
+ "product": "2026 TOPPS CHROME UPDATE BASEBALL",
+ "opener": [
+  "SATURDAY'S",
+  "LIVE SHOW",
+  "HITS"
+ ],
+ "pulled": [
+  "PULLED LIVE",
+  "IN THE DODGERS SPOT"
+ ],
+ "outro": [
+  "PULLED LIVE ON WHATNOT",
+  "@outta_nowhere_cards",
+  "ALL HITS: ON-CARDS.COM"
+ ],
+ "audio_file": "music/trap-hype.mp3",
+ "seed": 103
+}

@@ -1,0 +1,28 @@
+{
+ "photo": "hits/2026-12-13/murakami-refractor.jpg",
+ "card_rect": [
+  326,
+  413,
+  1294,
+  1623
+ ],
+ "name": "MUNETAKA MURAKAMI",
+ "detail": "REFRACTOR  ·  RC",
+ "product": "2026 TOPPS CHROME UPDATE BASEBALL",
+ "opener": [
+  "SUNDAY'S",
+  "LIVE SHOW",
+  "HITS"
+ ],
+ "pulled": [
+  "PULLED LIVE",
+  "IN THE WHITE SOX SPOT"
+ ],
+ "outro": [
+  "PULLED LIVE ON WHATNOT",
+  "@outta_nowhere_cards",
+  "ALL HITS: ON-CARDS.COM"
+ ],
+ "audio_file": "music/action-sport-rock.mp3",
+ "seed": 105
+}

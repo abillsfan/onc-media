@@ -1,0 +1,28 @@
+{
+ "photo": "hits/2026-12-13/crow-armstrong-diamond-impact.jpg",
+ "card_rect": [
+  303,
+  422,
+  1239,
+  1592
+ ],
+ "name": "PETE CROW-ARMSTRONG",
+ "detail": "DIAMOND IMPACT",
+ "product": "2026 TOPPS CHROME UPDATE BASEBALL",
+ "opener": [
+  "SUNDAY'S",
+  "LIVE SHOW",
+  "HITS"
+ ],
+ "pulled": [
+  "PULLED LIVE",
+  "IN THE CUBS SPOT"
+ ],
+ "outro": [
+  "PULLED LIVE ON WHATNOT",
+  "@outta_nowhere_cards",
+  "ALL HITS: ON-CARDS.COM"
+ ],
+ "audio_file": "music/blues-rock-09.mp3",
+ "seed": 108
+}

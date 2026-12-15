@@ -1,0 +1,28 @@
+{
+ "photo": "hits/2026-12-13/quero-lightboard.jpg",
+ "card_rect": [
+  272,
+  355,
+  1264,
+  1595
+ ],
+ "name": "JEFERSON QUERO",
+ "detail": "LIGHTBOARD LOGO  ·  RC",
+ "product": "2026 TOPPS CHROME UPDATE BASEBALL",
+ "opener": [
+  "SUNDAY'S",
+  "LIVE SHOW",
+  "HITS"
+ ],
+ "pulled": [
+  "PULLED LIVE",
+  "IN THE BREWERS SPOT"
+ ],
+ "outro": [
+  "PULLED LIVE ON WHATNOT",
+  "@outta_nowhere_cards",
+  "ALL HITS: ON-CARDS.COM"
+ ],
+ "audio_file": "music/stomp-clap-rock.mp3",
+ "seed": 102
+}

@@ -1,0 +1,28 @@
+{
+ "photo": "hits/2026-12-12/gray-yellow-auto.jpg",
+ "card_rect": [
+  728,
+  784,
+  1176,
+  1344
+ ],
+ "name": "PEYTON GRAY",
+ "detail": "YELLOW AUTO RC  ·  #'D 115/275",
+ "product": "2026 TOPPS CHROME UPDATE BASEBALL",
+ "opener": [
+  "SATURDAY'S",
+  "LIVE SHOW",
+  "HITS"
+ ],
+ "pulled": [
+  "PULLED LIVE",
+  "IN THE RANGERS SPOT"
+ ],
+ "outro": [
+  "PULLED LIVE ON WHATNOT",
+  "@outta_nowhere_cards",
+  "ALL HITS: ON-CARDS.COM"
+ ],
+ "audio_file": "music/stomp-percussion.mp3",
+ "seed": 106
+}
