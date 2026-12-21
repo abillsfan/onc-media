@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-20",
  "sources": [
   {
    "name": "Topps.com release calendar",
@@ -11,83 +11,6 @@
   }
  ],
  "items": [
-  {
-   "date": "2026-12-15",
-   "name": "2026 Panini Prizm Disney Friends and Foes",
-   "sport": "Non-sport",
-   "brand": "Panini",
-   "source": "Cardsmiths Breaks release calendar",
-   "faq": false
-  },
-  {
-   "date": "2026-12-16",
-   "name": "2026 Panini Select WNBA Basketball",
-   "sport": "Basketball",
-   "brand": "Panini",
-   "source": "Cardsmiths Breaks release calendar",
-   "faq": false
-  },
-  {
-   "date": "2026-12-16",
-   "name": "2026 Topps Chrome Football",
-   "sport": "Football",
-   "brand": "Topps",
-   "source": "Topps.com release calendar",
-   "faq": true,
-   "preorder": "2026-10-19",
-   "topps": [
-    {
-     "format": "Mega Box",
-     "url": "https://www.topps.com/products/2026-topps-chrome-r-football-mega-box",
-     "soldout": true
-    },
-    {
-     "format": "Value Box",
-     "url": "https://www.topps.com/products/2026-topps-chrome-r-football-value-box",
-     "soldout": true
-    },
-    {
-     "format": "Hanger Box",
-     "url": "https://www.topps.com/products/2026-topps-chrome-r-football-hanger-box",
-     "soldout": true
-    }
-   ],
-   "status_checked": "2026-12-04",
-   "note": "Hobby released Nov 18; Topps.com lists Mega Boxes Dec 16"
-  },
-  {
-   "date": "2026-12-16",
-   "name": "2026-27 Panini Donruss Basketball",
-   "sport": "Basketball",
-   "brand": "Panini",
-   "source": "Cardsmiths Breaks release calendar",
-   "faq": false
-  },
-  {
-   "date": "2026-12-16",
-   "name": "2026-27 Upper Deck Allure Hockey",
-   "sport": "Hockey",
-   "brand": "Upper Deck",
-   "source": "Cardsmiths Breaks release calendar",
-   "faq": false
-  },
-  {
-   "date": "2026-12-17",
-   "name": "2026-27 Topps Hoops Basketball",
-   "sport": "Basketball",
-   "brand": "Topps",
-   "source": "Topps.com release calendar",
-   "faq": true,
-   "note": "Topps.com lists Mega and Hanger Boxes Dec 17"
-  },
-  {
-   "date": "2026-12-18",
-   "name": "2026 Panini Immaculate Football",
-   "sport": "Football",
-   "brand": "Panini",
-   "source": "Cardsmiths Breaks release calendar",
-   "faq": false
-  },
   {
    "date": "2026-12-21",
    "name": "2026 Panini Prizm Marvel Villains",
@@ -106,16 +29,8 @@
   },
   {
    "date": "2026-12-23",
-   "name": "2026 Panini Combat Anthology",
-   "sport": "Combat",
-   "brand": "Panini",
-   "source": "Cardsmiths Breaks release calendar",
-   "faq": false
-  },
-  {
-   "date": "2026-12-23",
-   "name": "2026 Panini Flawless FIFA World Cup Soccer",
-   "sport": "Soccer",
+   "name": "2026 Panini Mangaverse Football",
+   "sport": "Football",
    "brand": "Panini",
    "source": "Cardsmiths Breaks release calendar",
    "faq": false
@@ -138,6 +53,15 @@
    "faq": false
   },
   {
+   "date": "2026-12-23",
+   "name": "2026 Topps Stadium Club Football",
+   "sport": "Football",
+   "brand": "Topps",
+   "source": "Topps.com release calendar",
+   "faq": true,
+   "note": "Topps.com lists the Mega Box Jan 6"
+  },
+  {
    "date": "2026-12-28",
    "name": "2026 Topps MLS Black and White Soccer",
    "sport": "Soccer",
@@ -151,6 +75,14 @@
    "sport": "Racing",
    "brand": "Topps",
    "source": "Topps.com release calendar",
+   "faq": false
+  },
+  {
+   "date": "2026-12-30",
+   "name": "2026 Panini Combat Anthology",
+   "sport": "Combat",
+   "brand": "Panini",
+   "source": "Cardsmiths Breaks release calendar",
    "faq": false
   },
   {
@@ -202,6 +134,14 @@
    "faq": false
   },
   {
+   "date": "2026-12-31",
+   "name": "2026 Panini Flawless FIFA World Cup Soccer",
+   "sport": "Soccer",
+   "brand": "Panini",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
    "date": "2027-01-06",
    "name": "2026 Topps Museum Collection World Baseball Classic",
    "sport": "Baseball",
@@ -210,13 +150,12 @@
    "faq": false
   },
   {
-   "date": "2027-01-06",
-   "name": "2026 Topps Stadium Club Football",
-   "sport": "Football",
+   "date": "2027-01-07",
+   "name": "2025-26 Topps Arctic Basketball",
+   "sport": "Basketball",
    "brand": "Topps",
-   "source": "Topps.com release calendar",
-   "faq": true,
-   "note": "Topps.com lists the Mega Box Jan 6; Cardsmiths Breaks lists Dec 23"
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
   },
   {
    "date": "2027-01-07",
@@ -228,8 +167,8 @@
   },
   {
    "date": "2027-01-08",
-   "name": "2026 Panini Donruss Elite Road to Women's World Cup",
-   "sport": "Soccer",
+   "name": "2026-27 Panini WNBA One and One Basketball",
+   "sport": "Basketball",
    "brand": "Panini",
    "source": "Cardsmiths Breaks release calendar",
    "faq": false
@@ -262,12 +201,13 @@
    "preorder": "2026-12-14"
   },
   {
-   "date": "2027-01-15",
-   "name": "2026 Topps Stadium Club Football Members Only Box",
-   "sport": "Football",
+   "date": "2027-01-19",
+   "name": "2025-26 Topps Royalty Basketball",
+   "sport": "Basketball",
    "brand": "Topps",
-   "source": "Cardsmiths Breaks release calendar",
-   "faq": false
+   "source": "Topps.com release calendar",
+   "faq": true,
+   "note": "Cardsmiths Breaks lists it as TBD"
   },
   {
    "date": "2027-01-22",
@@ -280,8 +220,48 @@
    "note": "Cardsmiths Breaks lists Dec 21, the Topps.com pre-order day"
   },
   {
+   "date": "2027-01-27",
+   "name": "2026 Panini Donruss Elite Road to Women's World Cup",
+   "sport": "Soccer",
+   "brand": "Panini",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
+   "date": "2027-01-27",
+   "name": "2026 Panini Noir Football",
+   "sport": "Football",
+   "brand": "Panini",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
+   "date": "2027-01-27",
+   "name": "2026-27 Panini Donruss Basketball",
+   "sport": "Basketball",
+   "brand": "Panini",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": true
+  },
+  {
    "date": "2027-01-29",
    "name": "2026-27 Upper Deck O-Pee-Chee Hockey",
+   "sport": "Hockey",
+   "brand": "Upper Deck",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
+   "date": "2027-02-11",
+   "name": "2026-27 Topps Flagship Basketball All Star Game Mega Box",
+   "sport": "Basketball",
+   "brand": "Topps",
+   "source": "Cardsmiths Breaks release calendar",
+   "faq": false
+  },
+  {
+   "date": "2027-02-17",
+   "name": "2026-27 Upper Deck SP Hockey",
    "sport": "Hockey",
    "brand": "Upper Deck",
    "source": "Cardsmiths Breaks release calendar",
