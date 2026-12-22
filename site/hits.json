@@ -1,5 +1,118 @@
 [
  {
+  "date": "2026-12-21",
+  "break": "Monday Christmas Break",
+  "format": "Pick-your-team break",
+  "product": "2026 Topps Chrome Football",
+  "product_url": "/2026-topps-chrome-football/",
+  "hits": [
+   {
+    "slug": "allen-serenity",
+    "player": "Josh Allen",
+    "team": "Bills",
+    "card": "Serenity Pink Refractor · #'d 159/250",
+    "photo": "hits/2026-12-21/allen-serenity.jpg",
+    "card_rect": [
+     279,
+     344,
+     1502,
+     1871
+    ]
+   },
+   {
+    "slug": "mahomes-xfractor",
+    "player": "Patrick Mahomes II",
+    "team": "Chiefs",
+    "card": "X-Fractor",
+    "photo": "hits/2026-12-21/mahomes-xfractor.jpg",
+    "card_rect": [
+     338,
+     274,
+     1561,
+     1802
+    ]
+   },
+   {
+    "slug": "iosivas-blue-xfractor",
+    "player": "Andrei Iosivas",
+    "team": "Bengals",
+    "card": "Blue X-Fractor · #'d 008/150",
+    "photo": "hits/2026-12-21/iosivas-blue-xfractor.jpg",
+    "card_rect": [
+     338,
+     268,
+     1561,
+     1796
+    ]
+   },
+   {
+    "slug": "beck-destiny",
+    "player": "Carson Beck",
+    "team": "Cardinals",
+    "card": "Destiny X-Fractor · RC",
+    "photo": "hits/2026-12-21/beck-destiny.jpg",
+    "card_rect": [
+     274,
+     268,
+     1496,
+     1796
+    ]
+   },
+   {
+    "slug": "allen-all-chrome",
+    "player": "Josh Allen",
+    "team": "Bills",
+    "card": "All Chrome Team X-Fractor",
+    "photo": "hits/2026-12-21/allen-all-chrome.jpg",
+    "card_rect": [
+     320,
+     268,
+     1543,
+     1796
+    ]
+   },
+   {
+    "slug": "purdy-xfractor",
+    "player": "Brock Purdy",
+    "team": "49ers",
+    "card": "X-Fractor",
+    "photo": "hits/2026-12-21/purdy-xfractor.jpg",
+    "card_rect": [
+     204,
+     268,
+     1427,
+     1796
+    ]
+   },
+   {
+    "slug": "purdy-touchdown-theory",
+    "player": "Brock Purdy",
+    "team": "49ers",
+    "card": "Touchdown Theory insert",
+    "photo": "hits/2026-12-21/purdy-touchdown-theory.jpg",
+    "card_rect": [
+     320,
+     332,
+     1543,
+     1860
+    ]
+   },
+   {
+    "slug": "laporta-xfractor",
+    "player": "Sam LaPorta",
+    "team": "Lions",
+    "card": "X-Fractor",
+    "photo": "hits/2026-12-21/laporta-xfractor.jpg",
+    "card_rect": [
+     338,
+     279,
+     1561,
+     1807
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-13",
   "break": "Sunday Morning Break",
   "format": "Pick-your-team break",
