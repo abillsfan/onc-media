@@ -1,5 +1,53 @@
 [
  {
+  "date": "2026-12-29",
+  "break": "Tuesday Morning Break",
+  "format": "Team breaks",
+  "product": "2026 Topps Chrome Football",
+  "product_url": "/2026-topps-chrome-football/",
+  "hits": [
+   {
+    "slug": "mendoza-lightboard",
+    "player": "Fernando Mendoza",
+    "team": "Raiders",
+    "card": "Lightboard Logo variation · RC · short print · about 1 rookie Lightboard per 220 Mega Boxes",
+    "photo": "hits/2026-12-29/mendoza-lightboard.jpg",
+    "card_rect": [
+     140,
+     10,
+     1370,
+     1548
+    ]
+   },
+   {
+    "slug": "allen-serenity-xfractor",
+    "player": "Josh Allen",
+    "team": "Bills",
+    "card": "Serenity X-Fractor",
+    "photo": "hits/2026-12-29/allen-serenity-xfractor.jpg",
+    "card_rect": [
+     230,
+     110,
+     1690,
+     1935
+    ]
+   },
+   {
+    "slug": "pacheco-aqua-lava",
+    "player": "Isiah Pacheco",
+    "team": "Lions",
+    "card": "Aqua Lava Refractor · #'d 066/199",
+    "photo": "hits/2026-12-29/pacheco-aqua-lava.jpg",
+    "card_rect": [
+     135,
+     10,
+     1385,
+     1572
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-21",
   "break": "Monday Christmas Break",
   "format": "Pick-your-team break",

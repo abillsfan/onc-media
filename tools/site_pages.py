@@ -138,14 +138,21 @@ def cta(text="Catch the next break live on Whatnot"):
 def build_hit_images(hits):
     for wk in hits:
         for h in wk["hits"]:
-            src = os.path.join(MEDIA, h["photo"])
             d = os.path.join(SITE, "images", "hits", wk["date"]); os.makedirs(d, exist_ok=True)
-            im = Image.open(src).convert("RGB")
-            card = im.crop(tuple(h["card_rect"])).resize((480, 600), Image.LANCZOS)   # 480x600 keeps the Hits page light
-            card.save(os.path.join(d, f'{h["slug"]}-card.webp'), "WEBP", quality=66, method=6)
-            card.save(os.path.join(d, f'{h["slug"]}-card.jpg'), "JPEG", quality=72, optimize=True, progressive=True)
-            full = im.resize((1200, round(im.height * 1200 / im.width)), Image.LANCZOS)
-            full.save(os.path.join(d, f'{h["slug"]}.jpg'), "JPEG", quality=80, optimize=True, progressive=True)
+            base = os.path.join(d, h["slug"])
+            # High-quality photos (Carl, Dec 2026). Images already on the site are kept as they are: never re-shrink them.
+            # To rebuild one, delete its three files from onc-website/images/hits/<date>/ first.
+            if not all(os.path.exists(base + x) for x in ("-card.webp", "-card.jpg", ".jpg")):
+                im = Image.open(os.path.join(MEDIA, h["photo"])).convert("RGB")
+                card = im.crop(tuple(h["card_rect"]))
+                cw = min(960, card.width // 4 * 4)
+                card = card.resize((cw, cw * 5 // 4), Image.LANCZOS)
+                card.save(base + "-card.webp", "WEBP", quality=86, method=6)
+                card.save(base + "-card.jpg", "JPEG", quality=88, optimize=True, progressive=True)
+                fw = min(1600, im.width)
+                im.resize((fw, round(im.height * fw / im.width)), Image.LANCZOS).save(base + ".jpg", "JPEG", quality=88, optimize=True, progressive=True)
+            with Image.open(base + "-card.jpg") as done:
+                h["_w"], h["_h"] = done.size
             h["_card"] = f'/images/hits/{wk["date"]}/{h["slug"]}-card'
             h["_full"] = f'/images/hits/{wk["date"]}/{h["slug"]}.jpg'
 
@@ -160,8 +167,8 @@ def hit_card(h, wk, heading="h3", eager=0):
     return f"""          <figure class="hit-card">
             <a href="{h['_full']}" target="_blank" rel="noopener" aria-label="Full photo: {e(h['player'])}">
               <picture>
-                <source srcset="{h['_card']}.webp" type="image/webp">
-                <img src="{h['_card']}.jpg" width="480" height="600" {'loading="eager" fetchpriority="high"' if eager == 2 else ('loading="eager"' if eager else 'loading="lazy"')} decoding="async" alt="{e(alt)}">
+                <source srcset="{h['_card']}.webp?v=hq" type="image/webp">
+                <img src="{h['_card']}.jpg?v=hq" width="{h['_w']}" height="{h['_h']}" {'loading="eager" fetchpriority="high"' if eager == 2 else ('loading="eager"' if eager else 'loading="lazy"')} decoding="async" alt="{e(alt)}">
               </picture>
             </a>
             <figcaption>
@@ -446,7 +453,7 @@ def hub_page(products, hits):
         weeks = sorted([w for w in hits if w["product"] == prod["name"]], key=lambda w: w["date"], reverse=True)
         n = sum(len(w["hits"]) for w in weeks)
         thumb = weeks[0]["hits"][0]["_card"] if weeks else None
-        img = (f'<picture><source srcset="{thumb}.webp" type="image/webp"><img src="{thumb}.jpg" width="480" height="600" loading="lazy" decoding="async" alt="{e(prod["name"])} hit"></picture>' if thumb else "")
+        img = (f'<picture><source srcset="{thumb}.webp?v=hq" type="image/webp"><img src="{thumb}.jpg?v=hq" width="{weeks[0]["hits"][0]["_w"]}" height="{weeks[0]["hits"][0]["_h"]}" loading="lazy" decoding="async" alt="{e(prod["name"])} hit"></picture>' if thumb else "")
         last = nice_date(weeks[0]["date"]) if weeks else ""
         rows.append(f"""          <a class="product-card" href="/{prod['slug']}/">
             {img}
