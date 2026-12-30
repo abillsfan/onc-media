@@ -32,6 +32,7 @@ IMG_V = "20261024"  # logo/icon version tag; bump when the logo images change
 WHATNOT = "https://www.whatnot.com/invite/outta_nowhere_cards"
 FACEBOOK = "https://www.facebook.com/profile.php?id=61593196346193"
 TIKTOK = "https://www.tiktok.com/@outta_nowhere_cards"
+YOUTUBE = "https://www.youtube.com/@outta_nowhere_cards"
 EBAY = "https://www.ebay.com/sch/i.html?_ssn=cwright181"
 TODAY = datetime.date.today().isoformat()
 e = html.escape
@@ -100,7 +101,7 @@ def page(path, title, desc, crumbs, body, og_image="/images/og-image.jpg", extra
     <div class="wrap footer-inner">
       <div>
         <strong>Outta Nowhere Cards</strong> · On-Cards.com<br>
-        <span class="handle">@outta_nowhere_cards</span> on Whatnot, Facebook &amp; TikTok<br>
+        <span class="handle">@outta_nowhere_cards</span> on Whatnot, Facebook, TikTok &amp; YouTube<br>
         <a href="mailto:info@on-cards.com">info@on-cards.com</a>
       </div>
       <nav class="footer-links" aria-label="More pages">
@@ -111,7 +112,7 @@ def page(path, title, desc, crumbs, body, og_image="/images/og-image.jpg", extra
       </nav>
       <div class="fine">
         &copy; <span id="year">2026</span> Outta Nowhere Cards. All rights reserved.<br>
-        Whatnot, Facebook and TikTok are trademarks of their respective owners. ONC is an independent seller.
+        Whatnot, Facebook, TikTok and YouTube are trademarks of their respective owners. ONC is an independent seller.
       </div>
     </div>
   </footer>
@@ -130,6 +131,7 @@ def cta(text="Catch the next break live on Whatnot"):
             <a class="btn btn-whatnot btn-lg js-whatnot" href="{WHATNOT}" target="_blank" rel="noopener"><span class="live-dot"></span> Follow on Whatnot</a>
             <a class="btn btn-blue btn-lg js-facebook" href="{FACEBOOK}" target="_blank" rel="noopener"><span>Follow on Facebook</span></a>
             <a class="btn btn-tiktok btn-lg js-tiktok" href="{TIKTOK}" target="_blank" rel="noopener"><span>Follow on TikTok</span></a>
+            <a class="btn btn-youtube btn-lg js-youtube" href="{YOUTUBE}" target="_blank" rel="noopener"><span>Watch on YouTube</span></a>
           </div>
         </div>"""
 
